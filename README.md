@@ -152,14 +152,14 @@ MIT © 2026 Chirag Singhal
 <!-- DATA:BEGIN -->
 ## Current readings
 
-_Updated 2026-11-30T01:40:16.359Z · as of 2026-11-27 · 82 series tracked_
+_Updated 2026-11-30T10:42:57.833Z · as of 2026-11-27 · 82 series tracked_
 
 | Index | Value | Zone | As of | Previous | Change |
 | :--- | ---: | :--- | :--- | ---: | ---: |
-| Tickertape Market Mood Index | 66.33 | Greed | 2026-11-27 | 64.77 | +1.56 |
-| CNN Fear & Greed Index | 24.89 | Extreme Fear | 2026-11-27 | 21.34 | +3.54 |
+| Tickertape Market Mood Index | 67.38 | Greed | 2026-11-30 | 66.33 | +1.05 |
+| CNN Fear & Greed Index | 24.89 | Extreme Fear | 2026-11-30 | 24.89 | +0.00 |
 | Crypto Fear & Greed Index | 19.00 | Extreme Fear | 2026-11-30 | 11.00 | +8.00 |
-| India VIX | 16.68 | — | 2026-11-27 | 16.84 | -0.16 |
+| India VIX | 16.16 | — | 2026-11-30 | 16.23 | -0.07 |
 
 ![Market sentiment gauges](docs/assets/sentiment-gauges.svg)
 
