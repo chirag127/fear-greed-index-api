@@ -11,29 +11,35 @@ on:
       - "data/**"
       - "scripts/**"
       - ".github/workflows/deploy.yml"
+  pull_request:
+    paths:
+      - "README.md"
+      - "data/**"
+      - "scripts/**"
+      - ".github/workflows/deploy.yml"
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: "pages"
+  group: "pages-${{ github.ref }}"
   cancel-in-progress: false
 
 jobs:
-  build-deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+
+      - name: Verify committed API data
+        run: node scripts/verify.mjs
 
       - name: Regenerate README from data
         run: node scripts/build-readme.mjs
@@ -44,11 +50,21 @@ jobs:
           PUBLIC_GA4_ID: ${{ vars.PUBLIC_GA4_ID }}
           PUBLIC_GA_HOSTS: ${{ vars.PUBLIC_GA_HOSTS }}
 
-      - uses: actions/configure-pages@v5
-
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
       - id: deployment
         uses: actions/deploy-pages@v4
