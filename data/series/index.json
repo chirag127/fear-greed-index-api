@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T06:51:22.443Z",
+  "generated": "2026-12-10T14:53:43.284Z",
   "count": 82,
   "declared": 82,
   "groups": {
@@ -130,7 +130,7 @@
       "points": 53,
       "first": "2026-09-16",
       "last": "2026-12-10",
-      "lastValue": 72.675,
+      "lastValue": 70.5719,
       "zone": {
         "label": "Greed",
         "color": "#27ae60"
@@ -153,7 +153,7 @@
       "points": 2509,
       "first": "2016-09-16",
       "last": "2026-12-10",
-      "lastValue": 14.22,
+      "lastValue": 14.52,
       "zone": null
     },
     {
@@ -196,7 +196,7 @@
       "points": 2521,
       "first": "2016-09-16",
       "last": "2026-12-10",
-      "lastValue": 84380.8516,
+      "lastValue": 83968.2891,
       "zone": null
     },
     {
@@ -216,7 +216,7 @@
       "points": 2525,
       "first": "2016-09-16",
       "last": "2026-12-10",
-      "lastValue": 34642.6016,
+      "lastValue": 34495.1016,
       "zone": null
     },
     {
@@ -236,7 +236,7 @@
       "points": 53,
       "first": "2026-09-16",
       "last": "2026-12-10",
-      "lastValue": 25893.45,
+      "lastValue": 25719.45,
       "zone": null
     },
     {
@@ -254,10 +254,10 @@
       "source": "cnn.com",
       "sourceUrl": "https://edition.cnn.com/markets/fear-and-greed",
       "description": "CNN US equity fear/greed composite, equal-weight across seven indicators.",
-      "points": 1576,
+      "points": 1577,
       "first": "2020-09-01",
-      "last": "2026-12-09",
-      "lastValue": 28.8286,
+      "last": "2026-12-10",
+      "lastValue": 30.8571,
       "zone": {
         "label": "Fear",
         "color": "#e67e22"
@@ -277,10 +277,10 @@
       "source": "cnn.com",
       "sourceUrl": "https://edition.cnn.com/markets/fear-and-greed",
       "description": "CNN sub-indicator: S&P 500 Momentum. Raw indicator value (not a 0-100 score).",
-      "points": 1575,
+      "points": 1576,
       "first": "2020-09-01",
-      "last": "2026-12-09",
-      "lastValue": 7258.07,
+      "last": "2026-12-10",
+      "lastValue": 7257.3,
       "zone": null
     },
     {
@@ -297,10 +297,10 @@
       "source": "cnn.com",
       "sourceUrl": "https://edition.cnn.com/markets/fear-and-greed",
       "description": "CNN sub-indicator: S&P 125-Day Momentum. Raw indicator value (not a 0-100 score).",
-      "points": 1575,
+      "points": 1576,
       "first": "2020-09-01",
-      "last": "2026-12-09",
-      "lastValue": 7567.1042,
+      "last": "2026-12-10",
+      "lastValue": 7565.7109,
       "zone": null
     },
     {
@@ -317,10 +317,10 @@
       "source": "cnn.com",
       "sourceUrl": "https://edition.cnn.com/markets/fear-and-greed",
       "description": "CNN sub-indicator: Stock Price Strength. Raw indicator value (not a 0-100 score).",
-      "points": 1576,
+      "points": 1577,
       "first": "2020-09-01",
-      "last": "2026-12-09",
-      "lastValue": -7.1083,
+      "last": "2026-12-10",
+      "lastValue": -6.8565,
       "zone": null
     },
     {
@@ -337,10 +337,10 @@
       "source": "cnn.com",
       "sourceUrl": "https://edition.cnn.com/markets/fear-and-greed",
       "description": "CNN sub-indicator: Stock Price Breadth. Raw indicator value (not a 0-100 score).",
-      "points": 1576,
+      "points": 1577,
       "first": "2020-09-01",
-      "last": "2026-12-09",
-      "lastValue": 616.5208,
+      "last": "2026-12-10",
+      "lastValue": 604.9205,
       "zone": null
     },
     {
@@ -357,10 +357,10 @@
       "source": "cnn.com",
       "sourceUrl": "https://edition.cnn.com/markets/fear-and-greed",
       "description": "CNN sub-indicator: Put/Call Options. Raw indicator value (not a 0-100 score).",
-      "points": 1575,
+      "points": 1576,
       "first": "2020-09-01",
-      "last": "2026-12-09",
-      "lastValue": 0.8375,
+      "last": "2026-12-10",
+      "lastValue": 0.8053,
       "zone": null
     },
     {
@@ -377,10 +377,10 @@
       "source": "cnn.com",
       "sourceUrl": "https://edition.cnn.com/markets/fear-and-greed",
       "description": "CNN sub-indicator: Market Volatility (VIX). Raw indicator value (not a 0-100 score).",
-      "points": 1575,
+      "points": 1576,
       "first": "2020-09-01",
-      "last": "2026-12-09",
-      "lastValue": 20.73,
+      "last": "2026-12-10",
+      "lastValue": 20.33,
       "zone": null
     },
     {
@@ -397,10 +397,10 @@
       "source": "cnn.com",
       "sourceUrl": "https://edition.cnn.com/markets/fear-and-greed",
       "description": "CNN sub-indicator: VIX 50-Day Average. Raw indicator value (not a 0-100 score).",
-      "points": 1575,
+      "points": 1576,
       "first": "2020-09-01",
-      "last": "2026-12-09",
-      "lastValue": 20.0644,
+      "last": "2026-12-10",
+      "lastValue": 20.1442,
       "zone": null
     },
     {
@@ -417,10 +417,10 @@
       "source": "cnn.com",
       "sourceUrl": "https://edition.cnn.com/markets/fear-and-greed",
       "description": "CNN sub-indicator: Junk Bond Demand. Raw indicator value (not a 0-100 score).",
-      "points": 1576,
+      "points": 1577,
       "first": "2020-09-01",
-      "last": "2026-12-09",
-      "lastValue": 1.2776,
+      "last": "2026-12-10",
+      "lastValue": 1.2711,
       "zone": null
     },
     {
@@ -437,10 +437,10 @@
       "source": "cnn.com",
       "sourceUrl": "https://edition.cnn.com/markets/fear-and-greed",
       "description": "CNN sub-indicator: Safe Haven Demand. Raw indicator value (not a 0-100 score).",
-      "points": 1575,
+      "points": 1576,
       "first": "2020-09-01",
-      "last": "2026-12-09",
-      "lastValue": -4.9483,
+      "last": "2026-12-10",
+      "lastValue": -5.4853,
       "zone": null
     },
     {
@@ -457,10 +457,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Trailing price-to-earnings ratio for NIFTY 50, as published by NSE.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 21.15,
+      "last": "2026-12-10",
+      "lastValue": 20.95,
       "zone": null
     },
     {
@@ -477,10 +477,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Price-to-book ratio for NIFTY 50.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 3.19,
+      "last": "2026-12-10",
+      "lastValue": 3.16,
       "zone": null
     },
     {
@@ -496,10 +496,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Dividend yield for NIFTY 50 in percent. High yield often marks value/despair.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 1.31,
+      "last": "2026-12-10",
+      "lastValue": 1.33,
       "zone": null
     },
     {
@@ -518,7 +518,7 @@
       "points": 2537,
       "first": "2016-09-01",
       "last": "2026-12-10",
-      "lastValue": 25856.6504,
+      "lastValue": 25719.45,
       "zone": null
     },
     {
@@ -535,10 +535,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Trailing price-to-earnings ratio for NIFTY 100, as published by NSE.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 20.48,
+      "last": "2026-12-10",
+      "lastValue": 20.31,
       "zone": null
     },
     {
@@ -555,10 +555,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Price-to-book ratio for NIFTY 100.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 3.24,
+      "last": "2026-12-10",
+      "lastValue": 3.22,
       "zone": null
     },
     {
@@ -574,10 +574,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Dividend yield for NIFTY 100 in percent. High yield often marks value/despair.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 1.32,
+      "last": "2026-12-10",
+      "lastValue": 1.33,
       "zone": null
     },
     {
@@ -596,7 +596,7 @@
       "points": 2536,
       "first": "2016-09-01",
       "last": "2026-12-10",
-      "lastValue": 26751,
+      "lastValue": 26607.15,
       "zone": null
     },
     {
@@ -613,10 +613,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Trailing price-to-earnings ratio for NIFTY 500, as published by NSE.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 22.71,
+      "last": "2026-12-10",
+      "lastValue": 22.52,
       "zone": null
     },
     {
@@ -633,10 +633,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Price-to-book ratio for NIFTY 500.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 3.41,
+      "last": "2026-12-10",
+      "lastValue": 3.38,
       "zone": null
     },
     {
@@ -652,10 +652,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Dividend yield for NIFTY 500 in percent. High yield often marks value/despair.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 1.17,
+      "last": "2026-12-10",
+      "lastValue": 1.18,
       "zone": null
     },
     {
@@ -674,7 +674,7 @@
       "points": 2536,
       "first": "2016-09-01",
       "last": "2026-12-10",
-      "lastValue": 24227.5996,
+      "lastValue": 24111.9,
       "zone": null
     },
     {
@@ -691,10 +691,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Trailing price-to-earnings ratio for NIFTY NEXT 50, as published by NSE.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 17.86,
+      "last": "2026-12-10",
+      "lastValue": 17.79,
       "zone": null
     },
     {
@@ -711,10 +711,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Price-to-book ratio for NIFTY NEXT 50.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 3.54,
+      "last": "2026-12-10",
+      "lastValue": 3.53,
       "zone": null
     },
     {
@@ -730,9 +730,9 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Dividend yield for NIFTY NEXT 50 in percent. High yield often marks value/despair.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
+      "last": "2026-12-10",
       "lastValue": 1.34,
       "zone": null
     },
@@ -749,10 +749,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Closing level of NIFTY NEXT 50.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 73828.9,
+      "last": "2026-12-10",
+      "lastValue": 73414.5,
       "zone": null
     },
     {
@@ -769,10 +769,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Trailing price-to-earnings ratio for NIFTY BANK, as published by NSE.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 14.21,
+      "last": "2026-12-10",
+      "lastValue": 14.12,
       "zone": null
     },
     {
@@ -789,10 +789,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Price-to-book ratio for NIFTY BANK.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 1.94,
+      "last": "2026-12-10",
+      "lastValue": 1.92,
       "zone": null
     },
     {
@@ -808,10 +808,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Dividend yield for NIFTY BANK in percent. High yield often marks value/despair.",
-      "points": 2488,
+      "points": 2489,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 0.97,
+      "last": "2026-12-10",
+      "lastValue": 0.98,
       "zone": null
     },
     {
@@ -830,7 +830,7 @@
       "points": 2536,
       "first": "2016-09-01",
       "last": "2026-12-10",
-      "lastValue": 64308.6992,
+      "lastValue": 63869.55,
       "zone": null
     },
     {
@@ -847,10 +847,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Trailing price-to-earnings ratio for NIFTY MIDCAP 100, as published by NSE.",
-      "points": 2141,
+      "points": 2142,
       "first": "2018-04-02",
-      "last": "2026-12-09",
-      "lastValue": 28.22,
+      "last": "2026-12-10",
+      "lastValue": 27.97,
       "zone": null
     },
     {
@@ -867,10 +867,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Price-to-book ratio for NIFTY MIDCAP 100.",
-      "points": 2141,
+      "points": 2142,
       "first": "2018-04-02",
-      "last": "2026-12-09",
-      "lastValue": 4,
+      "last": "2026-12-10",
+      "lastValue": 3.97,
       "zone": null
     },
     {
@@ -886,10 +886,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Dividend yield for NIFTY MIDCAP 100 in percent. High yield often marks value/despair.",
-      "points": 2141,
+      "points": 2142,
       "first": "2018-04-02",
-      "last": "2026-12-09",
-      "lastValue": 0.86,
+      "last": "2026-12-10",
+      "lastValue": 0.87,
       "zone": null
     },
     {
@@ -905,10 +905,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Closing level of NIFTY MIDCAP 100.",
-      "points": 2141,
+      "points": 2142,
       "first": "2018-04-02",
-      "last": "2026-12-09",
-      "lastValue": 62510.65,
+      "last": "2026-12-10",
+      "lastValue": 62282.25,
       "zone": null
     },
     {
@@ -925,10 +925,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Trailing price-to-earnings ratio for NIFTY MIDCAP 150, as published by NSE.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 28.51,
+      "last": "2026-12-10",
+      "lastValue": 28.29,
       "zone": null
     },
     {
@@ -945,10 +945,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Price-to-book ratio for NIFTY MIDCAP 150.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 4.03,
+      "last": "2026-12-10",
+      "lastValue": 4,
       "zone": null
     },
     {
@@ -964,9 +964,9 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Dividend yield for NIFTY MIDCAP 150 in percent. High yield often marks value/despair.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
+      "last": "2026-12-10",
       "lastValue": 0.91,
       "zone": null
     },
@@ -983,10 +983,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Closing level of NIFTY MIDCAP 150.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 22867.7,
+      "last": "2026-12-10",
+      "lastValue": 22787.6,
       "zone": null
     },
     {
@@ -1003,10 +1003,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Trailing price-to-earnings ratio for NIFTY SMALLCAP 100, as published by NSE.",
-      "points": 2141,
+      "points": 2142,
       "first": "2018-04-02",
-      "last": "2026-12-09",
-      "lastValue": 35.82,
+      "last": "2026-12-10",
+      "lastValue": 35.51,
       "zone": null
     },
     {
@@ -1023,10 +1023,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Price-to-book ratio for NIFTY SMALLCAP 100.",
-      "points": 2141,
+      "points": 2142,
       "first": "2018-04-02",
-      "last": "2026-12-09",
-      "lastValue": 3.92,
+      "last": "2026-12-10",
+      "lastValue": 3.88,
       "zone": null
     },
     {
@@ -1042,10 +1042,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Dividend yield for NIFTY SMALLCAP 100 in percent. High yield often marks value/despair.",
-      "points": 2141,
+      "points": 2142,
       "first": "2018-04-02",
-      "last": "2026-12-09",
-      "lastValue": 0.6,
+      "last": "2026-12-10",
+      "lastValue": 0.61,
       "zone": null
     },
     {
@@ -1061,10 +1061,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Closing level of NIFTY SMALLCAP 100.",
-      "points": 2141,
+      "points": 2142,
       "first": "2018-04-02",
-      "last": "2026-12-09",
-      "lastValue": 19998.3,
+      "last": "2026-12-10",
+      "lastValue": 19923.7,
       "zone": null
     },
     {
@@ -1081,10 +1081,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Trailing price-to-earnings ratio for NIFTY SMALLCAP 250, as published by NSE.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 32.95,
+      "last": "2026-12-10",
+      "lastValue": 32.73,
       "zone": null
     },
     {
@@ -1101,10 +1101,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Price-to-book ratio for NIFTY SMALLCAP 250.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 3.52,
+      "last": "2026-12-10",
+      "lastValue": 3.5,
       "zone": null
     },
     {
@@ -1120,9 +1120,9 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Dividend yield for NIFTY SMALLCAP 250 in percent. High yield often marks value/despair.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
+      "last": "2026-12-10",
       "lastValue": 0.73,
       "zone": null
     },
@@ -1139,10 +1139,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Closing level of NIFTY SMALLCAP 250.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 18197.25,
+      "last": "2026-12-10",
+      "lastValue": 18130.7,
       "zone": null
     },
     {
@@ -1160,10 +1160,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Trailing P/E for the NIFTY IT sector index — the valuation-rotation view.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 21.45,
+      "last": "2026-12-10",
+      "lastValue": 21.05,
       "zone": null
     },
     {
@@ -1181,10 +1181,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Trailing P/E for the NIFTY AUTO sector index — the valuation-rotation view.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 30.85,
+      "last": "2026-12-10",
+      "lastValue": 30.82,
       "zone": null
     },
     {
@@ -1202,10 +1202,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Trailing P/E for the NIFTY FMCG sector index — the valuation-rotation view.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 34.59,
+      "last": "2026-12-10",
+      "lastValue": 34.43,
       "zone": null
     },
     {
@@ -1223,10 +1223,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Trailing P/E for the NIFTY METAL sector index — the valuation-rotation view.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 14.12,
+      "last": "2026-12-10",
+      "lastValue": 13.89,
       "zone": null
     },
     {
@@ -1244,10 +1244,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Trailing P/E for the NIFTY PHARMA sector index — the valuation-rotation view.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 48.89,
+      "last": "2026-12-10",
+      "lastValue": 48.67,
       "zone": null
     },
     {
@@ -1265,10 +1265,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Trailing P/E for the NIFTY REALTY sector index — the valuation-rotation view.",
-      "points": 2496,
+      "points": 2497,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 39.58,
+      "last": "2026-12-10",
+      "lastValue": 39.32,
       "zone": null
     },
     {
@@ -1286,10 +1286,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Trailing P/E for the NIFTY ENERGY sector index — the valuation-rotation view.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 13.26,
+      "last": "2026-12-10",
+      "lastValue": 13.18,
       "zone": null
     },
     {
@@ -1307,10 +1307,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Trailing P/E for the NIFTY FINANCIAL SERVICES sector index — the valuation-rotation view.",
-      "points": 2530,
+      "points": 2531,
       "first": "2016-09-01",
-      "last": "2026-12-09",
-      "lastValue": 16.94,
+      "last": "2026-12-10",
+      "lastValue": 16.79,
       "zone": null
     },
     {
@@ -1326,10 +1326,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Advances minus declines across NIFTY 50 constituents. Breadth thrusts precede trend changes.",
-      "points": 53,
+      "points": 54,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": -18,
+      "last": "2026-12-10",
+      "lastValue": -24,
       "zone": null
     },
     {
@@ -1346,10 +1346,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Advances / (advances + declines) for NIFTY 50. Above 0.5 means broad participation.",
-      "points": 53,
+      "points": 54,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": 0.32,
+      "last": "2026-12-10",
+      "lastValue": 0.26,
       "zone": null
     },
     {
@@ -1365,10 +1365,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Advances minus declines across NIFTY 100 constituents. Breadth thrusts precede trend changes.",
-      "points": 53,
+      "points": 54,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": -16,
+      "last": "2026-12-10",
+      "lastValue": -40,
       "zone": null
     },
     {
@@ -1385,10 +1385,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Advances / (advances + declines) for NIFTY 100. Above 0.5 means broad participation.",
-      "points": 53,
+      "points": 54,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": 0.42,
+      "last": "2026-12-10",
+      "lastValue": 0.3,
       "zone": null
     },
     {
@@ -1404,10 +1404,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Advances minus declines across NIFTY 500 constituents. Breadth thrusts precede trend changes.",
-      "points": 53,
+      "points": 54,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": -105,
+      "last": "2026-12-10",
+      "lastValue": -205,
       "zone": null
     },
     {
@@ -1424,10 +1424,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Advances / (advances + declines) for NIFTY 500. Above 0.5 means broad participation.",
-      "points": 53,
+      "points": 54,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": 0.394,
+      "last": "2026-12-10",
+      "lastValue": 0.294,
       "zone": null
     },
     {
@@ -1443,10 +1443,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Advances minus declines across NIFTY NEXT 50 constituents. Breadth thrusts precede trend changes.",
-      "points": 53,
+      "points": 54,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": 2,
+      "last": "2026-12-10",
+      "lastValue": -16,
       "zone": null
     },
     {
@@ -1463,10 +1463,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Advances / (advances + declines) for NIFTY NEXT 50. Above 0.5 means broad participation.",
-      "points": 53,
+      "points": 54,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": 0.52,
+      "last": "2026-12-10",
+      "lastValue": 0.34,
       "zone": null
     },
     {
@@ -1482,10 +1482,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Advances minus declines across NIFTY BANK constituents. Breadth thrusts precede trend changes.",
-      "points": 53,
+      "points": 54,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": 0,
+      "last": "2026-12-10",
+      "lastValue": -6,
       "zone": null
     },
     {
@@ -1502,10 +1502,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Advances / (advances + declines) for NIFTY BANK. Above 0.5 means broad participation.",
-      "points": 53,
+      "points": 54,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": 0.5,
+      "last": "2026-12-10",
+      "lastValue": 0.2857,
       "zone": null
     },
     {
@@ -1521,10 +1521,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Advances minus declines across NIFTY MIDCAP 100 constituents. Breadth thrusts precede trend changes.",
-      "points": 53,
+      "points": 54,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": -38,
+      "last": "2026-12-10",
+      "lastValue": -68,
       "zone": null
     },
     {
@@ -1541,10 +1541,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Advances / (advances + declines) for NIFTY MIDCAP 100. Above 0.5 means broad participation.",
-      "points": 53,
+      "points": 54,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": 0.31,
+      "last": "2026-12-10",
+      "lastValue": 0.16,
       "zone": null
     },
     {
@@ -1560,10 +1560,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Advances minus declines across NIFTY MIDCAP 150 constituents. Breadth thrusts precede trend changes.",
-      "points": 53,
+      "points": 54,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": -46,
+      "last": "2026-12-10",
+      "lastValue": -84,
       "zone": null
     },
     {
@@ -1580,10 +1580,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Advances / (advances + declines) for NIFTY MIDCAP 150. Above 0.5 means broad participation.",
-      "points": 53,
+      "points": 54,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": 0.3467,
+      "last": "2026-12-10",
+      "lastValue": 0.22,
       "zone": null
     },
     {
@@ -1599,10 +1599,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Advances minus declines across NIFTY SMALLCAP 100 constituents. Breadth thrusts precede trend changes.",
-      "points": 53,
+      "points": 54,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": -26,
+      "last": "2026-12-10",
+      "lastValue": -42,
       "zone": null
     },
     {
@@ -1619,10 +1619,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Advances / (advances + declines) for NIFTY SMALLCAP 100. Above 0.5 means broad participation.",
-      "points": 53,
+      "points": 54,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": 0.37,
+      "last": "2026-12-10",
+      "lastValue": 0.29,
       "zone": null
     },
     {
@@ -1638,10 +1638,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Advances minus declines across NIFTY SMALLCAP 250 constituents. Breadth thrusts precede trend changes.",
-      "points": 53,
+      "points": 54,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": -43,
+      "last": "2026-12-10",
+      "lastValue": -81,
       "zone": null
     },
     {
@@ -1658,10 +1658,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Advances / (advances + declines) for NIFTY SMALLCAP 250. Above 0.5 means broad participation.",
-      "points": 53,
+      "points": 54,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": 0.412,
+      "last": "2026-12-10",
+      "lastValue": 0.336,
       "zone": null
     },
     {
@@ -1677,10 +1677,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/fiidiiTradeReact",
       "description": "Foreign institutional net buy/sell in the cash market, in INR crore.",
-      "points": 52,
+      "points": 53,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": 3412.23,
+      "last": "2026-12-10",
+      "lastValue": 4985.56,
       "zone": null
     },
     {
@@ -1696,10 +1696,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/fiidiiTradeReact",
       "description": "Domestic institutional net buy/sell in the cash market, in INR crore.",
-      "points": 52,
+      "points": 53,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": -654.44,
+      "last": "2026-12-10",
+      "lastValue": 3944.39,
       "zone": null
     },
     {
@@ -1716,10 +1716,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/fiidiiTradeReact",
       "description": "Running sum of FII net flows — the persistent-foreign-selling signal.",
-      "points": 52,
+      "points": 53,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": 52521.05,
+      "last": "2026-12-10",
+      "lastValue": 57506.61,
       "zone": null
     },
     {
@@ -1736,10 +1736,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/fiidiiTradeReact",
       "description": "Running sum of DII net flows. DIIs often absorb FII selling.",
-      "points": 52,
+      "points": 53,
       "first": "2026-09-16",
-      "last": "2026-12-09",
-      "lastValue": 52163.27,
+      "last": "2026-12-10",
+      "lastValue": 56107.66,
       "zone": null
     }
   ]
