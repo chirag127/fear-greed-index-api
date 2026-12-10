@@ -17,6 +17,12 @@ on:
       - "data/**"
       - "scripts/**"
       - ".github/workflows/deploy.yml"
+  # Data commits from the collect job use GITHUB_TOKEN, which does not trigger
+  # push workflows, so redeploy after every successful collect run.
+  workflow_run:
+    workflows: [collect]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -28,6 +34,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7

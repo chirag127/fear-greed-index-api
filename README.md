@@ -1,6 +1,6 @@
 # Fear & Greed Index API
 
-> Free static JSON API for market fear & greed — 80 series from four independent sources, collected hourly by GitHub Actions, served from GitHub Pages and `raw.githubusercontent.com`. Zero dependencies, zero servers, zero cost.
+> Free static JSON API for market fear & greed — 82 series from independent public sources, collected hourly by GitHub Actions, served from GitHub Pages and `raw.githubusercontent.com`. Zero dependencies, zero servers, zero cost.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![collect](https://github.com/chirag127/fear-greed-index-api/actions/workflows/scrape.yml/badge.svg)](https://github.com/chirag127/fear-greed-index-api/actions/workflows/scrape.yml)
@@ -18,7 +18,7 @@ paid terminal. It merges:
 | [alternative.me](https://alternative.me/crypto/fear-and-greed-index/) | Crypto Fear & Greed, **full history since 2018-02-01** |
 | NSE (`allIndices`, `fiidiiTradeReact`) | P/E, P/B and dividend yield for 9 indices + 8 sectors, index levels, advance/decline breadth, India VIX, FII/DII flows |
 
-**80 series, 5,700+ data points, updated hourly.**
+**82 series, 135,000+ data points, updated hourly.**
 
 ## Endpoints
 
@@ -26,12 +26,12 @@ Everything is a static file. No auth, no rate limits, CDN-cached.
 
 | URL | Description |
 | --- | --- |
-| `https://market-mood-index.api.oriz.in/data/latest.json` | Current snapshot — headline values, zones, flows, breadth |
-| `https://market-mood-index.api.oriz.in/data/series/index.json` | **The contract**: catalogue of all 80 series with units, groups, zone bands and comparison specs |
-| `https://market-mood-index.api.oriz.in/data/series/<id>.json` | One series' full history |
+| `https://chirag127.github.io/fear-greed-index-api/data/latest.json` | Current snapshot — headline values, zones, flows, breadth |
+| `https://chirag127.github.io/fear-greed-index-api/data/series/index.json` | **The contract**: catalogue of all series with units, groups, zone bands and comparison specs |
+| `https://chirag127.github.io/fear-greed-index-api/data/series/<id>.json` | One series' full history |
 | `https://raw.githubusercontent.com/chirag127/fear-greed-index-api/main/data/series/<id>.json` | Same, without the Pages dependency |
 
-Mirror on GitHub Pages: `https://chirag127.github.io/fear-greed-index-api/`
+The API base URL is GitHub Pages: `https://chirag127.github.io/fear-greed-index-api/`. There is no custom domain.
 
 ### Series shape
 
