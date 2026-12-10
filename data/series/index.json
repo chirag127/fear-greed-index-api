@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T14:53:43.284Z",
+  "generated": "2026-12-10T23:45:42.597Z",
   "count": 82,
   "declared": 82,
   "groups": {
@@ -257,10 +257,10 @@
       "points": 1577,
       "first": "2020-09-01",
       "last": "2026-12-10",
-      "lastValue": 30.8571,
+      "lastValue": 24.1143,
       "zone": {
-        "label": "Fear",
-        "color": "#e67e22"
+        "label": "Extreme Fear",
+        "color": "#c0392b"
       }
     },
     {
@@ -280,7 +280,7 @@
       "points": 1576,
       "first": "2020-09-01",
       "last": "2026-12-10",
-      "lastValue": 7257.3,
+      "lastValue": 7046.57,
       "zone": null
     },
     {
@@ -300,7 +300,7 @@
       "points": 1576,
       "first": "2020-09-01",
       "last": "2026-12-10",
-      "lastValue": 7565.7109,
+      "lastValue": 7564.025,
       "zone": null
     },
     {
@@ -320,7 +320,7 @@
       "points": 1577,
       "first": "2020-09-01",
       "last": "2026-12-10",
-      "lastValue": -6.8565,
+      "lastValue": -7.196,
       "zone": null
     },
     {
@@ -340,7 +340,7 @@
       "points": 1577,
       "first": "2020-09-01",
       "last": "2026-12-10",
-      "lastValue": 604.9205,
+      "lastValue": 587.1984,
       "zone": null
     },
     {
@@ -360,7 +360,7 @@
       "points": 1576,
       "first": "2020-09-01",
       "last": "2026-12-10",
-      "lastValue": 0.8053,
+      "lastValue": 0.8618,
       "zone": null
     },
     {
@@ -380,7 +380,7 @@
       "points": 1576,
       "first": "2020-09-01",
       "last": "2026-12-10",
-      "lastValue": 20.33,
+      "lastValue": 26.23,
       "zone": null
     },
     {
@@ -400,7 +400,7 @@
       "points": 1576,
       "first": "2020-09-01",
       "last": "2026-12-10",
-      "lastValue": 20.1442,
+      "lastValue": 20.2622,
       "zone": null
     },
     {
@@ -420,7 +420,7 @@
       "points": 1577,
       "first": "2020-09-01",
       "last": "2026-12-10",
-      "lastValue": 1.2711,
+      "lastValue": 1.3135,
       "zone": null
     },
     {
@@ -440,7 +440,7 @@
       "points": 1576,
       "first": "2020-09-01",
       "last": "2026-12-10",
-      "lastValue": -5.4853,
+      "lastValue": -8.5564,
       "zone": null
     },
     {
