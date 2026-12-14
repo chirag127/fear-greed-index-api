@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T09:54:41.033Z",
+  "generated": "2026-12-14T01:34:01.262Z",
   "count": 82,
   "declared": 82,
   "groups": {
@@ -171,10 +171,10 @@
       "source": "alternative.me",
       "sourceUrl": "https://alternative.me/crypto/fear-and-greed-index/",
       "description": "alternative.me crypto sentiment composite. A fast, 24/7 risk-appetite proxy.",
-      "points": 3234,
+      "points": 3235,
       "first": "2018-02-01",
-      "last": "2026-12-13",
-      "lastValue": 7,
+      "last": "2026-12-14",
+      "lastValue": 6,
       "zone": {
         "label": "Extreme Fear",
         "color": "#c0392b"
