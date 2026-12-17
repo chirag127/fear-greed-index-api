@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17T11:26:37.035Z",
-  "asOf": "2026-12-16",
+  "updated": "2026-12-17T17:38:42.007Z",
+  "asOf": "2026-12-17",
   "headline": {
     "mmi": {
       "title": "Tickertape Market Mood Index",
       "short": "MMI",
-      "value": 51.8415,
+      "value": 51.8413,
       "date": "2026-12-17",
       "zone": {
         "label": "Neutral",
@@ -16,13 +16,13 @@
     "cnn-fng": {
       "title": "CNN Fear & Greed Index",
       "short": "CNN F&G",
-      "value": 22.5714,
+      "value": 31.5429,
       "date": "2026-12-17",
       "zone": {
-        "label": "Extreme Fear",
-        "color": "#c0392b"
+        "label": "Fear",
+        "color": "#e67e22"
       },
-      "previous": 22.5714
+      "previous": 28.2
     },
     "crypto-fng": {
       "title": "Crypto Fear & Greed Index",
@@ -38,10 +38,10 @@
     "india-vix": {
       "title": "India VIX",
       "short": "VIX",
-      "value": 14.1625,
+      "value": 14.16,
       "date": "2026-12-17",
       "zone": null,
-      "previous": 14.16
+      "previous": 14.58
     }
   },
   "tickertape": {
@@ -66,9 +66,9 @@
     }
   },
   "cnn": {
-    "value": 22.57,
-    "rating": "extreme fear",
-    "timestamp": "2026-12-17T11:11:01+00:00",
+    "value": 31.54,
+    "rating": "fear",
+    "timestamp": "2026-12-17T17:35:19+00:00",
     "previousClose": 22.57,
     "previous1Week": 24.49,
     "previous1Month": 25.95,
@@ -78,8 +78,8 @@
     "historyFrom": "2020-09-01",
     "historyTo": "2026-12-17",
     "componentDepths": {
-      "cnn-momentum-sp500": 1581,
-      "cnn-momentum-sp125": 1581,
+      "cnn-momentum-sp500": 1582,
+      "cnn-momentum-sp125": 1582,
       "cnn-price-strength": 1582,
       "cnn-price-breadth": 1582,
       "cnn-put-call": 1581,
@@ -101,7 +101,7 @@
         "name": "NIFTY 50",
         "level": 25660.25,
         "changePct": -0.03,
-        "pe": 20.91,
+        "pe": 20.9,
         "pb": 3.15,
         "dy": 1.33,
         "advances": 19,
@@ -127,8 +127,8 @@
         "name": "NIFTY 500",
         "level": 24029.6,
         "changePct": 0.12,
-        "pe": 22.42,
-        "pb": 3.36,
+        "pe": 22.45,
+        "pb": 3.37,
         "dy": 1.19,
         "advances": 247,
         "declines": 250,
@@ -140,8 +140,8 @@
         "name": "NIFTY NEXT 50",
         "level": 72793.85,
         "changePct": 0.08,
-        "pe": 17.63,
-        "pb": 3.49,
+        "pe": 17.64,
+        "pb": 3.5,
         "dy": 1.35,
         "advances": 22,
         "declines": 28,
@@ -153,9 +153,9 @@
         "name": "NIFTY BANK",
         "level": 63579.75,
         "changePct": 0.52,
-        "pe": 13.98,
-        "pb": 1.9,
-        "dy": 0.99,
+        "pe": 14.05,
+        "pb": 1.91,
+        "dy": 0.98,
         "advances": 10,
         "declines": 3,
         "yearHigh": 65193.4,
@@ -166,9 +166,9 @@
         "name": "NIFTY MIDCAP 100",
         "level": 62106.75,
         "changePct": 0.39,
-        "pe": 27.78,
-        "pb": 3.94,
-        "dy": 0.88,
+        "pe": 27.89,
+        "pb": 3.96,
+        "dy": 0.87,
         "advances": 53,
         "declines": 45,
         "yearHigh": 64450.9,
@@ -179,8 +179,8 @@
         "name": "NIFTY MIDCAP 150",
         "level": 22724,
         "changePct": 0.28,
-        "pe": 28.13,
-        "pb": 3.97,
+        "pe": 28.21,
+        "pb": 3.99,
         "dy": 0.92,
         "advances": 72,
         "declines": 76,
@@ -192,9 +192,9 @@
         "name": "NIFTY SMALLCAP 100",
         "level": 19839.15,
         "changePct": 0.92,
-        "pe": 35.04,
-        "pb": 3.83,
-        "dy": 0.62,
+        "pe": 35.36,
+        "pb": 3.87,
+        "dy": 0.61,
         "advances": 60,
         "declines": 40,
         "yearHigh": 20187.8,
@@ -205,8 +205,8 @@
         "name": "NIFTY SMALLCAP 250",
         "level": 18045.75,
         "changePct": 0.61,
-        "pe": 32.38,
-        "pb": 3.46,
+        "pe": 32.58,
+        "pb": 3.48,
         "dy": 0.74,
         "advances": 134,
         "declines": 116,
@@ -216,21 +216,21 @@
       }
     },
     "flows": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "rows": [
         {
           "category": "DII",
-          "date": "2026-12-16",
-          "buy": 16890.94,
-          "sell": 17317.3,
-          "net": -426.36
+          "date": "2026-12-17",
+          "buy": 15790.01,
+          "sell": 14439.52,
+          "net": 1350.49
         },
         {
           "category": "FII/FPI",
-          "date": "2026-12-16",
-          "buy": 15165.96,
-          "sell": 13181.55,
-          "net": 1984.41
+          "date": "2026-12-17",
+          "buy": 14220.8,
+          "sell": 12748.14,
+          "net": 1472.66
         }
       ]
     },
@@ -304,23 +304,23 @@
   "sources": {
     "yahoo": {
       "ok": true,
-      "ms": 239
+      "ms": 375
     },
     "tickertape": {
       "ok": true,
-      "ms": 164
+      "ms": 128
     },
     "nse": {
       "ok": true,
-      "ms": 940
+      "ms": 284
     },
     "cnn": {
       "ok": true,
-      "ms": 127
+      "ms": 187
     },
     "crypto": {
       "ok": true,
-      "ms": 292
+      "ms": 403
     }
   },
   "unavailable": [],
