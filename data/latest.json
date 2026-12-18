@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:39:58.951Z",
+  "updated": "2026-12-18T19:28:27.910Z",
   "asOf": "2026-12-18",
   "headline": {
     "mmi": {
@@ -16,13 +16,13 @@
     "cnn-fng": {
       "title": "CNN Fear & Greed Index",
       "short": "CNN F&G",
-      "value": 37.3143,
+      "value": 40.4,
       "date": "2026-12-18",
       "zone": {
         "label": "Fear",
         "color": "#e67e22"
       },
-      "previous": 37.3143
+      "previous": 37.4
     },
     "crypto-fng": {
       "title": "Crypto Fear & Greed Index",
@@ -41,7 +41,7 @@
       "value": 13.39,
       "date": "2026-12-18",
       "zone": null,
-      "previous": 14.16
+      "previous": 13.39
     }
   },
   "tickertape": {
@@ -66,9 +66,9 @@
     }
   },
   "cnn": {
-    "value": 37.31,
+    "value": 40.4,
     "rating": "fear",
-    "timestamp": "2026-12-18T14:39:14+00:00",
+    "timestamp": "2026-12-18T19:26:28+00:00",
     "previousClose": 32.03,
     "previous1Week": 27.8,
     "previous1Month": 29.89,
@@ -78,8 +78,8 @@
     "historyFrom": "2020-09-01",
     "historyTo": "2026-12-18",
     "componentDepths": {
-      "cnn-momentum-sp500": 1582,
-      "cnn-momentum-sp125": 1582,
+      "cnn-momentum-sp500": 1583,
+      "cnn-momentum-sp125": 1583,
       "cnn-price-strength": 1583,
       "cnn-price-breadth": 1583,
       "cnn-put-call": 1582,
@@ -304,23 +304,23 @@
   "sources": {
     "yahoo": {
       "ok": true,
-      "ms": 279
+      "ms": 309
     },
     "tickertape": {
       "ok": true,
-      "ms": 144
+      "ms": 194
     },
     "nse": {
       "ok": true,
-      "ms": 800
+      "ms": 208
     },
     "cnn": {
       "ok": true,
-      "ms": 134
+      "ms": 166
     },
     "crypto": {
       "ok": true,
-      "ms": 172
+      "ms": 235
     }
   },
   "unavailable": [],
