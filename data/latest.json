@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T22:45:29.991Z",
+  "updated": "2026-12-20T01:41:00.604Z",
   "asOf": "2026-12-18",
   "headline": {
     "mmi": {
@@ -27,13 +27,13 @@
     "crypto-fng": {
       "title": "Crypto Fear & Greed Index",
       "short": "Crypto F&G",
-      "value": 12,
-      "date": "2026-12-19",
+      "value": 13,
+      "date": "2026-12-20",
       "zone": {
         "label": "Extreme Fear",
         "color": "#c0392b"
       },
-      "previous": 10
+      "previous": 12
     },
     "india-vix": {
       "title": "India VIX",
@@ -90,10 +90,10 @@
     }
   },
   "crypto": {
-    "value": 12,
+    "value": 13,
     "classification": "Extreme Fear",
-    "timestamp": "2026-12-19",
-    "historyDays": 3240
+    "timestamp": "2026-12-20",
+    "historyDays": 3241
   },
   "nse": {
     "indices": {
@@ -304,23 +304,23 @@
   "sources": {
     "yahoo": {
       "ok": true,
-      "ms": 230
+      "ms": 257
     },
     "tickertape": {
       "ok": true,
-      "ms": 134
+      "ms": 97
     },
     "nse": {
       "ok": true,
-      "ms": 355
+      "ms": 241
     },
     "cnn": {
       "ok": true,
-      "ms": 224
+      "ms": 201
     },
     "crypto": {
       "ok": true,
-      "ms": 342
+      "ms": 232
     }
   },
   "unavailable": [],
