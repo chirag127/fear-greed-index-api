@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T14:03:35.420Z",
+  "updated": "2026-12-20T19:01:44.342Z",
   "asOf": "2026-12-18",
   "headline": {
     "mmi": {
@@ -304,19 +304,19 @@
   "sources": {
     "yahoo": {
       "ok": true,
-      "ms": 266
+      "ms": 292
     },
     "tickertape": {
       "ok": true,
-      "ms": 143
+      "ms": 117
     },
     "nse": {
       "ok": true,
-      "ms": 293
+      "ms": 802
     },
     "cnn": {
       "ok": true,
-      "ms": 261
+      "ms": 143
     },
     "crypto": {
       "ok": true,
