@@ -152,7 +152,7 @@ MIT © 2026 Chirag Singhal
 <!-- DATA:BEGIN -->
 ## Current readings
 
-_Updated 2026-12-20T19:01:44.342Z · as of 2026-12-18 · 82 series tracked_
+_Updated 2026-12-20T23:02:55.621Z · as of 2026-12-18 · 82 series tracked_
 
 | Index | Value | Zone | As of | Previous | Change |
 | :--- | ---: | :--- | :--- | ---: | ---: |
