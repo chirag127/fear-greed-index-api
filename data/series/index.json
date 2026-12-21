@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T03:55:25.731Z",
+  "generated": "2026-12-21T11:30:48.382Z",
   "count": 82,
   "declared": 82,
   "groups": {
@@ -130,10 +130,10 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-21",
-      "lastValue": 55.0447,
+      "lastValue": 52.6507,
       "zone": {
-        "label": "Greed",
-        "color": "#27ae60"
+        "label": "Neutral",
+        "color": "#95a5a6"
       }
     },
     {
@@ -153,7 +153,7 @@
       "points": 2516,
       "first": "2016-09-16",
       "last": "2026-12-21",
-      "lastValue": 13.97,
+      "lastValue": 13.615,
       "zone": null
     },
     {
@@ -193,10 +193,10 @@
       "source": "finance.yahoo.com",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EBSESN/",
       "description": "BSE Sensex close, 10 years of daily history. Included for comparison against Nifty 50.",
-      "points": 2527,
+      "points": 2528,
       "first": "2016-09-16",
-      "last": "2026-12-18",
-      "lastValue": 83654.3984,
+      "last": "2026-12-21",
+      "lastValue": 83165.6172,
       "zone": null
     },
     {
@@ -216,7 +216,7 @@
       "points": 2532,
       "first": "2016-09-16",
       "last": "2026-12-21",
-      "lastValue": 32682.5,
+      "lastValue": 32741.8008,
       "zone": null
     },
     {
@@ -236,7 +236,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-21",
-      "lastValue": 25635.65,
+      "lastValue": 25562.55,
       "zone": null
     },
     {
@@ -254,10 +254,10 @@
       "source": "cnn.com",
       "sourceUrl": "https://edition.cnn.com/markets/fear-and-greed",
       "description": "CNN US equity fear/greed composite, equal-weight across seven indicators.",
-      "points": 1583,
+      "points": 1584,
       "first": "2020-09-01",
-      "last": "2026-12-18",
-      "lastValue": 40.4286,
+      "last": "2026-12-21",
+      "lastValue": 38.5714,
       "zone": {
         "label": "Fear",
         "color": "#e67e22"
@@ -377,10 +377,10 @@
       "source": "cnn.com",
       "sourceUrl": "https://edition.cnn.com/markets/fear-and-greed",
       "description": "CNN sub-indicator: Market Volatility (VIX). Raw indicator value (not a 0-100 score).",
-      "points": 1582,
+      "points": 1583,
       "first": "2020-09-01",
-      "last": "2026-12-18",
-      "lastValue": 17.39,
+      "last": "2026-12-21",
+      "lastValue": 17.76,
       "zone": null
     },
     {
@@ -397,10 +397,10 @@
       "source": "cnn.com",
       "sourceUrl": "https://edition.cnn.com/markets/fear-and-greed",
       "description": "CNN sub-indicator: VIX 50-Day Average. Raw indicator value (not a 0-100 score).",
-      "points": 1582,
+      "points": 1583,
       "first": "2020-09-01",
-      "last": "2026-12-18",
-      "lastValue": 21.1038,
+      "last": "2026-12-21",
+      "lastValue": 21.1622,
       "zone": null
     },
     {
@@ -518,7 +518,7 @@
       "points": 2544,
       "first": "2016-09-01",
       "last": "2026-12-21",
-      "lastValue": 25615.9004,
+      "lastValue": 25562.5508,
       "zone": null
     },
     {
@@ -596,7 +596,7 @@
       "points": 2543,
       "first": "2016-09-01",
       "last": "2026-12-21",
-      "lastValue": 26488.6992,
+      "lastValue": 26400.9004,
       "zone": null
     },
     {
@@ -674,7 +674,7 @@
       "points": 2543,
       "first": "2016-09-01",
       "last": "2026-12-21",
-      "lastValue": 23994.1504,
+      "lastValue": 23916.5,
       "zone": null
     },
     {
@@ -752,7 +752,7 @@
       "points": 2537,
       "first": "2016-09-01",
       "last": "2026-12-18",
-      "lastValue": 73028.55,
+      "lastValue": 72284.4,
       "zone": null
     },
     {
@@ -830,7 +830,7 @@
       "points": 2543,
       "first": "2016-09-01",
       "last": "2026-12-21",
-      "lastValue": 63364.1484,
+      "lastValue": 62906.9492,
       "zone": null
     },
     {
@@ -908,7 +908,7 @@
       "points": 2148,
       "first": "2018-04-02",
       "last": "2026-12-18",
-      "lastValue": 62067.95,
+      "lastValue": 61653.45,
       "zone": null
     },
     {
@@ -986,7 +986,7 @@
       "points": 2537,
       "first": "2016-09-01",
       "last": "2026-12-18",
-      "lastValue": 22702.75,
+      "lastValue": 22563.3,
       "zone": null
     },
     {
@@ -1064,7 +1064,7 @@
       "points": 2148,
       "first": "2018-04-02",
       "last": "2026-12-18",
-      "lastValue": 19888.2,
+      "lastValue": 19822.5,
       "zone": null
     },
     {
@@ -1142,7 +1142,7 @@
       "points": 2537,
       "first": "2016-09-01",
       "last": "2026-12-18",
-      "lastValue": 18057.85,
+      "lastValue": 18001.8,
       "zone": null
     },
     {
@@ -1329,7 +1329,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": -29,
+      "lastValue": -26,
       "zone": null
     },
     {
@@ -1349,7 +1349,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 0.2,
+      "lastValue": 0.24,
       "zone": null
     },
     {
@@ -1368,7 +1368,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": -42,
+      "lastValue": -52,
       "zone": null
     },
     {
@@ -1388,7 +1388,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 0.28,
+      "lastValue": 0.24,
       "zone": null
     },
     {
@@ -1407,7 +1407,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": -240,
+      "lastValue": -249,
       "zone": null
     },
     {
@@ -1427,7 +1427,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 0.254,
+      "lastValue": 0.25,
       "zone": null
     },
     {
@@ -1446,7 +1446,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": -13,
+      "lastValue": -26,
       "zone": null
     },
     {
@@ -1466,7 +1466,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 0.36,
+      "lastValue": 0.24,
       "zone": null
     },
     {
@@ -1485,7 +1485,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": -10,
+      "lastValue": -12,
       "zone": null
     },
     {
@@ -1505,7 +1505,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 0.1429,
+      "lastValue": 0.0714,
       "zone": null
     },
     {
@@ -1524,7 +1524,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": -45,
+      "lastValue": -63,
       "zone": null
     },
     {
@@ -1544,7 +1544,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 0.27,
+      "lastValue": 0.18,
       "zone": null
     },
     {
@@ -1563,7 +1563,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": -84,
+      "lastValue": -95,
       "zone": null
     },
     {
@@ -1583,7 +1583,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 0.2133,
+      "lastValue": 0.18,
       "zone": null
     },
     {
@@ -1602,7 +1602,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": -40,
+      "lastValue": -38,
       "zone": null
     },
     {
@@ -1622,7 +1622,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 0.29,
+      "lastValue": 0.31,
       "zone": null
     },
     {
@@ -1641,7 +1641,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": -114,
+      "lastValue": -102,
       "zone": null
     },
     {
@@ -1661,7 +1661,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 0.268,
+      "lastValue": 0.296,
       "zone": null
     },
     {
