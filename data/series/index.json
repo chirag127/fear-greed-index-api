@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T23:02:55.620Z",
+  "generated": "2026-12-21T03:55:25.731Z",
   "count": 82,
   "declared": 82,
   "groups": {
@@ -127,10 +127,10 @@
       "source": "tickertape.in",
       "sourceUrl": "https://www.tickertape.in/market-mood-index",
       "description": "India 0-100 fear/greed composite (price, volatility, breadth, flows, valuations).",
-      "points": 59,
+      "points": 60,
       "first": "2026-09-16",
-      "last": "2026-12-18",
-      "lastValue": 55.6985,
+      "last": "2026-12-21",
+      "lastValue": 55.0447,
       "zone": {
         "label": "Greed",
         "color": "#27ae60"
@@ -150,10 +150,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Implied 30-day volatility of Nifty options. Spikes mark panic; collapses mark complacency.",
-      "points": 2515,
+      "points": 2516,
       "first": "2016-09-16",
-      "last": "2026-12-18",
-      "lastValue": 13.39,
+      "last": "2026-12-21",
+      "lastValue": 13.97,
       "zone": null
     },
     {
@@ -171,10 +171,10 @@
       "source": "alternative.me",
       "sourceUrl": "https://alternative.me/crypto/fear-and-greed-index/",
       "description": "alternative.me crypto sentiment composite. A fast, 24/7 risk-appetite proxy.",
-      "points": 3241,
+      "points": 3242,
       "first": "2018-02-01",
-      "last": "2026-12-20",
-      "lastValue": 13,
+      "last": "2026-12-21",
+      "lastValue": 14,
       "zone": {
         "label": "Extreme Fear",
         "color": "#c0392b"
@@ -213,10 +213,10 @@
       "source": "finance.yahoo.com",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ECNXIT/",
       "description": "NIFTY IT index close, 10 years of daily history. A proxy for IT-sector risk appetite.",
-      "points": 2531,
+      "points": 2532,
       "first": "2016-09-16",
-      "last": "2026-12-18",
-      "lastValue": 32692.6992,
+      "last": "2026-12-21",
+      "lastValue": 32682.5,
       "zone": null
     },
     {
@@ -233,10 +233,10 @@
       "source": "tickertape.in",
       "sourceUrl": "https://www.tickertape.in/market-mood-index",
       "description": "Nifty level from Tickertape's own MMI snapshot, so the index the MMI was computed against lines up exactly with the score.",
-      "points": 59,
+      "points": 60,
       "first": "2026-09-16",
-      "last": "2026-12-18",
-      "lastValue": 25728.55,
+      "last": "2026-12-21",
+      "lastValue": 25635.65,
       "zone": null
     },
     {
@@ -515,10 +515,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Closing level of NIFTY 50.",
-      "points": 2543,
+      "points": 2544,
       "first": "2016-09-01",
-      "last": "2026-12-18",
-      "lastValue": 25728.55,
+      "last": "2026-12-21",
+      "lastValue": 25615.9004,
       "zone": null
     },
     {
@@ -593,10 +593,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Closing level of NIFTY 100.",
-      "points": 2542,
+      "points": 2543,
       "first": "2016-09-01",
-      "last": "2026-12-18",
-      "lastValue": 26591.15,
+      "last": "2026-12-21",
+      "lastValue": 26488.6992,
       "zone": null
     },
     {
@@ -671,10 +671,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Closing level of NIFTY 500.",
-      "points": 2542,
+      "points": 2543,
       "first": "2016-09-01",
-      "last": "2026-12-18",
-      "lastValue": 24122.05,
+      "last": "2026-12-21",
+      "lastValue": 23994.1504,
       "zone": null
     },
     {
@@ -752,7 +752,7 @@
       "points": 2537,
       "first": "2016-09-01",
       "last": "2026-12-18",
-      "lastValue": 73045.45,
+      "lastValue": 73028.55,
       "zone": null
     },
     {
@@ -827,10 +827,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/allIndices",
       "description": "Closing level of NIFTY BANK.",
-      "points": 2542,
+      "points": 2543,
       "first": "2016-09-01",
-      "last": "2026-12-18",
-      "lastValue": 63909.6,
+      "last": "2026-12-21",
+      "lastValue": 63364.1484,
       "zone": null
     },
     {
@@ -908,7 +908,7 @@
       "points": 2148,
       "first": "2018-04-02",
       "last": "2026-12-18",
-      "lastValue": 62459.7,
+      "lastValue": 62067.95,
       "zone": null
     },
     {
@@ -986,7 +986,7 @@
       "points": 2537,
       "first": "2016-09-01",
       "last": "2026-12-18",
-      "lastValue": 22859.25,
+      "lastValue": 22702.75,
       "zone": null
     },
     {
@@ -1064,7 +1064,7 @@
       "points": 2148,
       "first": "2018-04-02",
       "last": "2026-12-18",
-      "lastValue": 20004.2,
+      "lastValue": 19888.2,
       "zone": null
     },
     {
@@ -1142,7 +1142,7 @@
       "points": 2537,
       "first": "2016-09-01",
       "last": "2026-12-18",
-      "lastValue": 18164.15,
+      "lastValue": 18057.85,
       "zone": null
     },
     {
@@ -1329,7 +1329,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 14,
+      "lastValue": -29,
       "zone": null
     },
     {
@@ -1349,7 +1349,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 0.64,
+      "lastValue": 0.2,
       "zone": null
     },
     {
@@ -1368,7 +1368,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 18,
+      "lastValue": -42,
       "zone": null
     },
     {
@@ -1388,7 +1388,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 0.59,
+      "lastValue": 0.28,
       "zone": null
     },
     {
@@ -1407,7 +1407,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 62,
+      "lastValue": -240,
       "zone": null
     },
     {
@@ -1427,7 +1427,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 0.56,
+      "lastValue": 0.254,
       "zone": null
     },
     {
@@ -1446,7 +1446,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 4,
+      "lastValue": -13,
       "zone": null
     },
     {
@@ -1466,7 +1466,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 0.54,
+      "lastValue": 0.36,
       "zone": null
     },
     {
@@ -1485,7 +1485,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 4,
+      "lastValue": -10,
       "zone": null
     },
     {
@@ -1505,7 +1505,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 0.6429,
+      "lastValue": 0.1429,
       "zone": null
     },
     {
@@ -1524,7 +1524,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 11,
+      "lastValue": -45,
       "zone": null
     },
     {
@@ -1544,7 +1544,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 0.55,
+      "lastValue": 0.27,
       "zone": null
     },
     {
@@ -1563,7 +1563,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 23,
+      "lastValue": -84,
       "zone": null
     },
     {
@@ -1583,7 +1583,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 0.5733,
+      "lastValue": 0.2133,
       "zone": null
     },
     {
@@ -1602,7 +1602,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 22,
+      "lastValue": -40,
       "zone": null
     },
     {
@@ -1622,7 +1622,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 0.61,
+      "lastValue": 0.29,
       "zone": null
     },
     {
@@ -1641,7 +1641,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 21,
+      "lastValue": -114,
       "zone": null
     },
     {
@@ -1661,7 +1661,7 @@
       "points": 60,
       "first": "2026-09-16",
       "last": "2026-12-18",
-      "lastValue": 0.54,
+      "lastValue": 0.268,
       "zone": null
     },
     {
