@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:23:48.407Z",
+  "updated": "2026-12-22T22:43:40.592Z",
   "asOf": "2026-12-22",
   "headline": {
     "mmi": {
@@ -16,7 +16,7 @@
     "cnn-fng": {
       "title": "CNN Fear & Greed Index",
       "short": "CNN F&G",
-      "value": 43.1714,
+      "value": 44.1143,
       "date": "2026-12-22",
       "zone": {
         "label": "Fear",
@@ -38,10 +38,10 @@
     "india-vix": {
       "title": "India VIX",
       "short": "VIX",
-      "value": 13.3775,
+      "value": 13.34,
       "date": "2026-12-22",
       "zone": null,
-      "previous": 13.34
+      "previous": 13.62
     }
   },
   "tickertape": {
@@ -66,9 +66,9 @@
     }
   },
   "cnn": {
-    "value": 43.17,
+    "value": 44.11,
     "rating": "fear",
-    "timestamp": "2026-12-22T17:17:46+00:00",
+    "timestamp": "2026-12-22T22:28:04+00:00",
     "previousClose": 40.14,
     "previous1Week": 24.03,
     "previous1Month": 18.59,
@@ -304,23 +304,23 @@
   "sources": {
     "yahoo": {
       "ok": true,
-      "ms": 170
+      "ms": 211
     },
     "tickertape": {
       "ok": true,
-      "ms": 57
+      "ms": 68
     },
     "nse": {
       "ok": true,
-      "ms": 202
+      "ms": 645
     },
     "cnn": {
       "ok": true,
-      "ms": 88
+      "ms": 197
     },
     "crypto": {
       "ok": true,
-      "ms": 315
+      "ms": 208
     }
   },
   "unavailable": [],
