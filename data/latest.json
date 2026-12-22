@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:47:17.968Z",
+  "updated": "2026-12-22T02:32:56.946Z",
   "asOf": "2026-12-21",
   "headline": {
     "mmi": {
@@ -16,7 +16,7 @@
     "cnn-fng": {
       "title": "CNN Fear & Greed Index",
       "short": "CNN F&G",
-      "value": 40.1143,
+      "value": 40.1429,
       "date": "2026-12-21",
       "zone": {
         "label": "Fear",
@@ -27,13 +27,13 @@
     "crypto-fng": {
       "title": "Crypto Fear & Greed Index",
       "short": "Crypto F&G",
-      "value": 14,
-      "date": "2026-12-21",
+      "value": 12,
+      "date": "2026-12-22",
       "zone": {
         "label": "Extreme Fear",
         "color": "#c0392b"
       },
-      "previous": 13
+      "previous": 14
     },
     "india-vix": {
       "title": "India VIX",
@@ -66,11 +66,11 @@
     }
   },
   "cnn": {
-    "value": 40.11,
+    "value": 40.14,
     "rating": "fear",
-    "timestamp": "2026-12-21T20:46:45+00:00",
-    "previousClose": 38.57,
-    "previous1Week": 25.77,
+    "timestamp": "2026-12-21T23:59:53+00:00",
+    "previousClose": 38.63,
+    "previous1Week": 25.83,
     "previous1Month": 18.59,
     "previous1Year": 44.2,
     "historyDays": 1584,
@@ -80,20 +80,20 @@
     "componentDepths": {
       "cnn-momentum-sp500": 1584,
       "cnn-momentum-sp125": 1584,
-      "cnn-price-strength": 1584,
-      "cnn-price-breadth": 1584,
-      "cnn-put-call": 1583,
+      "cnn-price-strength": 1585,
+      "cnn-price-breadth": 1585,
+      "cnn-put-call": 1584,
       "cnn-vix": 1584,
       "cnn-vix50": 1584,
-      "cnn-junk-bond": 1584,
-      "cnn-safe-haven": 1583
+      "cnn-junk-bond": 1585,
+      "cnn-safe-haven": 1584
     }
   },
   "crypto": {
-    "value": 14,
+    "value": 12,
     "classification": "Extreme Fear",
-    "timestamp": "2026-12-21",
-    "historyDays": 3242
+    "timestamp": "2026-12-22",
+    "historyDays": 3243
   },
   "nse": {
     "indices": {
@@ -304,23 +304,23 @@
   "sources": {
     "yahoo": {
       "ok": true,
-      "ms": 187
+      "ms": 234
     },
     "tickertape": {
       "ok": true,
-      "ms": 68
+      "ms": 137
     },
     "nse": {
       "ok": true,
-      "ms": 670
+      "ms": 287
     },
     "cnn": {
       "ok": true,
-      "ms": 179
+      "ms": 230
     },
     "crypto": {
       "ok": true,
-      "ms": 354
+      "ms": 401
     }
   },
   "unavailable": [],

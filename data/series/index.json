@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T20:47:17.967Z",
+  "generated": "2026-12-22T02:32:56.944Z",
   "count": 82,
   "declared": 82,
   "groups": {
@@ -171,10 +171,10 @@
       "source": "alternative.me",
       "sourceUrl": "https://alternative.me/crypto/fear-and-greed-index/",
       "description": "alternative.me crypto sentiment composite. A fast, 24/7 risk-appetite proxy.",
-      "points": 3242,
+      "points": 3243,
       "first": "2018-02-01",
-      "last": "2026-12-21",
-      "lastValue": 14,
+      "last": "2026-12-22",
+      "lastValue": 12,
       "zone": {
         "label": "Extreme Fear",
         "color": "#c0392b"
@@ -196,7 +196,7 @@
       "points": 2528,
       "first": "2016-09-16",
       "last": "2026-12-21",
-      "lastValue": 83165.6172,
+      "lastValue": 83277.8203,
       "zone": null
     },
     {
@@ -257,7 +257,7 @@
       "points": 1584,
       "first": "2020-09-01",
       "last": "2026-12-21",
-      "lastValue": 40.1143,
+      "lastValue": 40.1429,
       "zone": {
         "label": "Fear",
         "color": "#e67e22"
@@ -280,7 +280,7 @@
       "points": 1583,
       "first": "2020-09-01",
       "last": "2026-12-21",
-      "lastValue": 7343.18,
+      "lastValue": 7349.16,
       "zone": null
     },
     {
@@ -300,7 +300,7 @@
       "points": 1583,
       "first": "2020-09-01",
       "last": "2026-12-21",
-      "lastValue": 7544.6379,
+      "lastValue": 7544.6858,
       "zone": null
     },
     {
@@ -320,7 +320,7 @@
       "points": 1584,
       "first": "2020-09-01",
       "last": "2026-12-21",
-      "lastValue": -5.6695,
+      "lastValue": -5.6669,
       "zone": null
     },
     {
@@ -340,7 +340,7 @@
       "points": 1584,
       "first": "2020-09-01",
       "last": "2026-12-21",
-      "lastValue": 462.9877,
+      "lastValue": 462.5493,
       "zone": null
     },
     {
@@ -360,7 +360,7 @@
       "points": 1583,
       "first": "2020-09-01",
       "last": "2026-12-21",
-      "lastValue": 0.8035,
+      "lastValue": 0.8042,
       "zone": null
     },
     {
@@ -420,7 +420,7 @@
       "points": 1584,
       "first": "2020-09-01",
       "last": "2026-12-21",
-      "lastValue": 1.3659,
+      "lastValue": 1.3646,
       "zone": null
     },
     {
@@ -440,7 +440,7 @@
       "points": 1583,
       "first": "2020-09-01",
       "last": "2026-12-21",
-      "lastValue": 2.1493,
+      "lastValue": 2.2058,
       "zone": null
     },
     {
