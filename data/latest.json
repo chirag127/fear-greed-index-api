@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-23T11:09:28.739Z",
-  "asOf": "2026-12-22",
+  "updated": "2026-12-23T18:38:44.186Z",
+  "asOf": "2026-12-23",
   "headline": {
     "mmi": {
       "title": "Tickertape Market Mood Index",
       "short": "MMI",
-      "value": 53.8968,
+      "value": 53.8304,
       "date": "2026-12-23",
       "zone": {
         "label": "Neutral",
@@ -16,13 +16,13 @@
     "cnn-fng": {
       "title": "CNN Fear & Greed Index",
       "short": "CNN F&G",
-      "value": 44.0286,
+      "value": 50.5714,
       "date": "2026-12-23",
       "zone": {
-        "label": "Fear",
-        "color": "#e67e22"
+        "label": "Neutral",
+        "color": "#95a5a6"
       },
-      "previous": 44.0286
+      "previous": 48.8857
     },
     "crypto-fng": {
       "title": "Crypto Fear & Greed Index",
@@ -45,9 +45,9 @@
     }
   },
   "tickertape": {
-    "value": 53.9,
+    "value": 53.83,
     "date": "2026-12-23",
-    "indicator": 53.9,
+    "indicator": 53.83,
     "nifty": 25526,
     "lastDay": {
       "value": 47.28,
@@ -66,9 +66,9 @@
     }
   },
   "cnn": {
-    "value": 44.03,
-    "rating": "fear",
-    "timestamp": "2026-12-23T10:54:01+00:00",
+    "value": 50.57,
+    "rating": "neutral",
+    "timestamp": "2026-12-23T18:36:14+00:00",
     "previousClose": 44.11,
     "previous1Week": 28.2,
     "previous1Month": 14.88,
@@ -78,8 +78,8 @@
     "historyFrom": "2020-09-01",
     "historyTo": "2026-12-23",
     "componentDepths": {
-      "cnn-momentum-sp500": 1585,
-      "cnn-momentum-sp125": 1585,
+      "cnn-momentum-sp500": 1586,
+      "cnn-momentum-sp125": 1586,
       "cnn-price-strength": 1586,
       "cnn-price-breadth": 1586,
       "cnn-put-call": 1585,
@@ -101,8 +101,8 @@
         "name": "NIFTY 50",
         "level": 25526,
         "changePct": 0.24,
-        "pe": 20.74,
-        "pb": 3.12,
+        "pe": 20.79,
+        "pb": 3.13,
         "dy": 1.34,
         "advances": 27,
         "declines": 21,
@@ -114,8 +114,8 @@
         "name": "NIFTY 100",
         "level": 26367.75,
         "changePct": 0.3,
-        "pe": 20.06,
-        "pb": 3.18,
+        "pe": 20.12,
+        "pb": 3.19,
         "dy": 1.34,
         "advances": 56,
         "declines": 42,
@@ -127,8 +127,8 @@
         "name": "NIFTY 500",
         "level": 23878.25,
         "changePct": 0.37,
-        "pe": 22.22,
-        "pb": 3.33,
+        "pe": 22.3,
+        "pb": 3.35,
         "dy": 1.19,
         "advances": 291,
         "declines": 204,
@@ -140,9 +140,9 @@
         "name": "NIFTY NEXT 50",
         "level": 72252.95,
         "changePct": 0.59,
-        "pe": 17.4,
-        "pb": 3.45,
-        "dy": 1.35,
+        "pe": 17.5,
+        "pb": 3.47,
+        "dy": 1.34,
         "advances": 29,
         "declines": 21,
         "yearHigh": 75000.4,
@@ -153,9 +153,9 @@
         "name": "NIFTY BANK",
         "level": 62990.5,
         "changePct": 0.4,
-        "pe": 13.87,
-        "pb": 1.89,
-        "dy": 1,
+        "pe": 13.92,
+        "pb": 1.9,
+        "dy": 0.99,
         "advances": 12,
         "declines": 1,
         "yearHigh": 65193.4,
@@ -166,9 +166,9 @@
         "name": "NIFTY MIDCAP 100",
         "level": 61446.25,
         "changePct": 0.3,
-        "pe": 27.51,
-        "pb": 3.9,
-        "dy": 0.89,
+        "pe": 27.59,
+        "pb": 3.91,
+        "dy": 0.88,
         "advances": 59,
         "declines": 39,
         "yearHigh": 64450.9,
@@ -179,8 +179,8 @@
         "name": "NIFTY MIDCAP 150",
         "level": 22502.2,
         "changePct": 0.36,
-        "pe": 27.84,
-        "pb": 3.93,
+        "pe": 27.94,
+        "pb": 3.95,
         "dy": 0.93,
         "advances": 87,
         "declines": 61,
@@ -192,9 +192,9 @@
         "name": "NIFTY SMALLCAP 100",
         "level": 19832.5,
         "changePct": 1.22,
-        "pe": 34.92,
-        "pb": 3.82,
-        "dy": 0.62,
+        "pe": 35.35,
+        "pb": 3.86,
+        "dy": 0.61,
         "advances": 64,
         "declines": 35,
         "yearHigh": 20187.8,
@@ -205,8 +205,8 @@
         "name": "NIFTY SMALLCAP 250",
         "level": 17970.7,
         "changePct": 0.87,
-        "pe": 32.16,
-        "pb": 3.44,
+        "pe": 32.44,
+        "pb": 3.47,
         "dy": 0.74,
         "advances": 148,
         "declines": 101,
@@ -216,21 +216,21 @@
       }
     },
     "flows": {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "rows": [
         {
           "category": "DII",
-          "date": "2026-12-22",
-          "buy": 15436.64,
-          "sell": 12105.2,
-          "net": 3331.44
+          "date": "2026-12-23",
+          "buy": 12905.22,
+          "sell": 12744.72,
+          "net": 160.5
         },
         {
           "category": "FII/FPI",
-          "date": "2026-12-22",
-          "buy": 11542.58,
-          "sell": 14076.89,
-          "net": -2534.31
+          "date": "2026-12-23",
+          "buy": 10367.89,
+          "sell": 10353.56,
+          "net": 14.33
         }
       ]
     },
@@ -304,23 +304,23 @@
   "sources": {
     "yahoo": {
       "ok": true,
-      "ms": 297
+      "ms": 353
     },
     "tickertape": {
       "ok": true,
-      "ms": 142
+      "ms": 148
     },
     "nse": {
       "ok": true,
-      "ms": 222
+      "ms": 217
     },
     "cnn": {
       "ok": true,
-      "ms": 217
+      "ms": 209
     },
     "crypto": {
       "ok": true,
-      "ms": 171
+      "ms": 280
     }
   },
   "unavailable": [],
