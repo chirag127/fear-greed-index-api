@@ -118,7 +118,7 @@ async function main() {
     snapshots.tickertape?.date ??
     todayIso();
 
-  writeJson('latest.json', {
+  if (!dryRun) writeJson('latest.json', {
     updated: new Date().toISOString(),
     asOf,
     headline,

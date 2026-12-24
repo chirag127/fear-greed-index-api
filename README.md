@@ -111,6 +111,16 @@ node scripts/check-no-lfs.mjs
 
 There is **nothing to install** — the collector uses Node's native `fetch` and has no dependencies.
 
+To preview collection without changing any stored API files, use
+`node scripts/collect.mjs --dry-run`. This still contacts the public sources.
+For offline synthetic regression checks, run `npm run test:local`.
+
+Build the local Pages artifact with `node scripts/build-site.mjs`. It rebuilds
+`_site/` from an explicit allowlist: the headline snapshot, series catalogue,
+registered series JSON and logo. Local settings, logs, archives and unrelated
+files are not copied. Git ignore rules are separate from this export boundary
+and do not configure cloud backups.
+
 ## Why the old data was deleted
 
 This repo was formerly `tickertape-mmi`, scraping a single number with `cheerio` and a regex. That regex

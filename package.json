@@ -12,7 +12,8 @@
     "collect": "node scripts/collect.mjs",
     "scrape": "node scripts/collect.mjs",
     "collect:dry": "node scripts/collect.mjs --dry-run",
-    "verify": "node scripts/verify.mjs"
+    "verify": "node scripts/verify.mjs",
+    "test:local": "node --test scripts/tests/local-behavior.test.mjs"
   },
   "keywords": [
     "fear-and-greed",

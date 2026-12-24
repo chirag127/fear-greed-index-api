@@ -1,5 +1,6 @@
 // Shared helpers: HTTP with browser-ish headers + retry, date normalisation, series store.
-import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, renameSync, rmSync } from 'node:fs';
+import { randomUUID } from 'node:crypto';
 import { dirname } from 'node:path';
 
 export const UA =
@@ -93,10 +94,18 @@ const dataDir = (p) => new URL(`../../data/${p}`, import.meta.url).pathname.repl
 export function readSeries(id) {
   const f = dataDir(`series/${id}.json`);
   if (!existsSync(f)) return { id, points: [] };
+  return JSON.parse(readFileSync(f, 'utf8'));
+}
+
+// Stage beside the destination so a failed write never truncates published JSON.
+// Each rename is atomic; this is not a transaction across multiple API files.
+function writeAtomic(f, text) {
+  const temp = `${f}.${randomUUID()}.tmp`;
   try {
-    return JSON.parse(readFileSync(f, 'utf8'));
-  } catch {
-    return { id, points: [] };
+    writeFileSync(temp, text, { flag: 'wx' });
+    renameSync(temp, f);
+  } finally {
+    rmSync(temp, { force: true });
   }
 }
 
@@ -104,7 +113,7 @@ export function writeSeries(id, points) {
   const dir = dataDir('series');
   mkdirSync(dir, { recursive: true });
   const clean = mergePoints([], points);
-  writeFileSync(
+  writeAtomic(
     dataDir(`series/${id}.json`),
     JSON.stringify({ id, updated: new Date().toISOString(), points: clean }, null, 0) + '\n',
   );
@@ -136,7 +145,7 @@ export function listSeries() {
 export function writeJson(relPath, obj) {
   const f = dataDir(relPath);
   mkdirSync(dirname(f), { recursive: true });
-  writeFileSync(f, JSON.stringify(obj, null, 2) + '\n');
+  writeAtomic(f, JSON.stringify(obj, null, 2) + '\n');
 }
 
 export function readJson(relPath, fallback = null) {

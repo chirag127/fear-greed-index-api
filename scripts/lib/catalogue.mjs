@@ -48,7 +48,7 @@ export function rebuildCatalogue({ incoming = null } = {}) {
   const groups = {};
   for (const s of catalogue) groups[s.group] = (groups[s.group] ?? 0) + 1;
 
-  writeJson('series/index.json', {
+  if (!incoming) writeJson('series/index.json', {
     generated: new Date().toISOString(),
     count: catalogue.length,
     declared: SERIES.length,

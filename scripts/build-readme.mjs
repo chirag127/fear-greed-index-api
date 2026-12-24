@@ -59,7 +59,9 @@ const table = [
   }),
 ].join('\n');
 
-const sources = Array.isArray(d.sources) ? d.sources : [];
+const sources = Object.entries(d.sources ?? {});
+const healthy = sources.filter(([, status]) => status.ok === true).map(([name]) => name);
+const failed = sources.filter(([, status]) => status.ok === false).map(([name]) => name);
 const unavailable = Array.isArray(d.unavailable) ? d.unavailable : [];
 
 const block = `${BEGIN}
@@ -79,7 +81,8 @@ ${table}
 
 ## Sources
 
-- Healthy: ${sources.length ? sources.map((s) => `\`${typeof s === 'string' ? s : s.name ?? s}\``).join(', ') : '—'}
+- Healthy: ${healthy.length ? healthy.map((name) => `\`${name}\``).join(', ') : 'none'}
+- Failed: ${failed.length ? failed.map((name) => `\`${name}\``).join(', ') : 'none'}
 - Unavailable: ${unavailable.length ? unavailable.map((s) => `\`${typeof s === 'string' ? s : s.name ?? s}\``).join(', ') : 'none'}
 
 ${END}`;
