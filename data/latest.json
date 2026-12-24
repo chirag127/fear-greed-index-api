@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T12:07:01.820Z",
-  "asOf": "2026-12-23",
+  "updated": "2026-12-24T19:23:26.857Z",
+  "asOf": "2026-12-24",
   "headline": {
     "mmi": {
       "title": "Tickertape Market Mood Index",
@@ -16,13 +16,13 @@
     "cnn-fng": {
       "title": "CNN Fear & Greed Index",
       "short": "CNN F&G",
-      "value": 48.6857,
+      "value": 54.2857,
       "date": "2026-12-24",
       "zone": {
         "label": "Neutral",
         "color": "#95a5a6"
       },
-      "previous": 48.6857
+      "previous": 51.7429
     },
     "crypto-fng": {
       "title": "Crypto Fear & Greed Index",
@@ -38,10 +38,10 @@
     "india-vix": {
       "title": "India VIX",
       "short": "VIX",
-      "value": 12.655,
+      "value": 12.66,
       "date": "2026-12-24",
       "zone": null,
-      "previous": 12.66
+      "previous": 13.07
     }
   },
   "tickertape": {
@@ -66,9 +66,9 @@
     }
   },
   "cnn": {
-    "value": 48.69,
+    "value": 54.29,
     "rating": "neutral",
-    "timestamp": "2026-12-24T11:51:31+00:00",
+    "timestamp": "2026-12-24T19:06:33+00:00",
     "previousClose": 48.74,
     "previous1Week": 37.4,
     "previous1Month": 10.96,
@@ -78,8 +78,8 @@
     "historyFrom": "2020-09-01",
     "historyTo": "2026-12-24",
     "componentDepths": {
-      "cnn-momentum-sp500": 1586,
-      "cnn-momentum-sp125": 1586,
+      "cnn-momentum-sp500": 1587,
+      "cnn-momentum-sp125": 1587,
       "cnn-price-strength": 1587,
       "cnn-price-breadth": 1587,
       "cnn-put-call": 1586,
@@ -216,21 +216,21 @@
       }
     },
     "flows": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "rows": [
         {
           "category": "DII",
-          "date": "2026-12-23",
-          "buy": 12905.22,
-          "sell": 12744.72,
-          "net": 160.5
+          "date": "2026-12-24",
+          "buy": 14492.91,
+          "sell": 12281.71,
+          "net": 2211.2
         },
         {
           "category": "FII/FPI",
-          "date": "2026-12-23",
-          "buy": 10367.89,
-          "sell": 10353.56,
-          "net": 14.33
+          "date": "2026-12-24",
+          "buy": 7177.25,
+          "sell": 9032.4,
+          "net": -1855.15
         }
       ]
     },
@@ -304,23 +304,23 @@
   "sources": {
     "yahoo": {
       "ok": true,
-      "ms": 325
+      "ms": 348
     },
     "tickertape": {
       "ok": true,
-      "ms": 161
+      "ms": 85
     },
     "nse": {
       "ok": true,
-      "ms": 357
+      "ms": 1588
     },
     "cnn": {
       "ok": true,
-      "ms": 352
+      "ms": 121
     },
     "crypto": {
       "ok": true,
-      "ms": 304
+      "ms": 148
     }
   },
   "unavailable": [],
