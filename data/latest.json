@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T23:53:48.832Z",
+  "updated": "2026-12-25T04:37:28.331Z",
   "asOf": "2026-12-24",
   "headline": {
     "mmi": {
@@ -27,13 +27,13 @@
     "crypto-fng": {
       "title": "Crypto Fear & Greed Index",
       "short": "Crypto F&G",
-      "value": 13,
-      "date": "2026-12-24",
+      "value": 15,
+      "date": "2026-12-25",
       "zone": {
         "label": "Extreme Fear",
         "color": "#c0392b"
       },
-      "previous": 10
+      "previous": 13
     },
     "india-vix": {
       "title": "India VIX",
@@ -68,7 +68,7 @@
   "cnn": {
     "value": 54.29,
     "rating": "neutral",
-    "timestamp": "2026-12-24T23:33:22+00:00",
+    "timestamp": "2026-12-24T23:59:55+00:00",
     "previousClose": 48.74,
     "previous1Week": 37.4,
     "previous1Month": 10.96,
@@ -80,20 +80,20 @@
     "componentDepths": {
       "cnn-momentum-sp500": 1587,
       "cnn-momentum-sp125": 1587,
-      "cnn-price-strength": 1587,
-      "cnn-price-breadth": 1587,
-      "cnn-put-call": 1586,
+      "cnn-price-strength": 1588,
+      "cnn-price-breadth": 1588,
+      "cnn-put-call": 1587,
       "cnn-vix": 1587,
       "cnn-vix50": 1587,
-      "cnn-junk-bond": 1587,
-      "cnn-safe-haven": 1586
+      "cnn-junk-bond": 1588,
+      "cnn-safe-haven": 1587
     }
   },
   "crypto": {
-    "value": 13,
+    "value": 15,
     "classification": "Extreme Fear",
-    "timestamp": "2026-12-24",
-    "historyDays": 3245
+    "timestamp": "2026-12-25",
+    "historyDays": 3246
   },
   "nse": {
     "indices": {
@@ -304,23 +304,23 @@
   "sources": {
     "yahoo": {
       "ok": true,
-      "ms": 359
+      "ms": 231
     },
     "tickertape": {
       "ok": true,
-      "ms": 131
+      "ms": 73
     },
     "nse": {
       "ok": true,
-      "ms": 788
+      "ms": 192
     },
     "cnn": {
       "ok": true,
-      "ms": 157
+      "ms": 276
     },
     "crypto": {
       "ok": true,
-      "ms": 289
+      "ms": 179
     }
   },
   "unavailable": [],
