@@ -50,8 +50,12 @@ and is advisory.
 
 - The repo is public. Keep private details, local paths, work emails and
   secrets out of every commit.
-- Work on `main`. Commit with the GitHub noreply address. Pull with rebase
-  first: the hourly bot pushes data commits.
+- Default branch is `main`; keep its history linear. Short-lived PR-topic
+  branches may prepare a PR before it is open. This permission does not authorize
+  automatic commits, pushes, worktrees, PR publication, or deployments. Do not
+  switch a shared checkout with unrelated work or another active owner.
+- Commit with the GitHub noreply address. Pull with rebase first: the hourly
+  bot pushes data commits.
 - Do not edit `data/` by hand, and do not edit inside the README
   `DATA:BEGIN`/`DATA:END` block. Scripts generate both.
 - Do not rename the repo or move the Pages URL. Outside consumers use it.
