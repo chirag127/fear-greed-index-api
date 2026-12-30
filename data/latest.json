@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:29:48.160Z",
+  "updated": "2026-12-30T00:05:28.319Z",
   "asOf": "2026-12-29",
   "headline": {
     "mmi": {
@@ -16,7 +16,7 @@
     "cnn-fng": {
       "title": "CNN Fear & Greed Index",
       "short": "CNN F&G",
-      "value": 49.7714,
+      "value": 49.1714,
       "date": "2026-12-29",
       "zone": {
         "label": "Neutral",
@@ -27,13 +27,13 @@
     "crypto-fng": {
       "title": "Crypto Fear & Greed Index",
       "short": "Crypto F&G",
-      "value": 12,
-      "date": "2026-12-29",
+      "value": 10,
+      "date": "2026-12-30",
       "zone": {
         "label": "Extreme Fear",
         "color": "#c0392b"
       },
-      "previous": 13
+      "previous": 12
     },
     "india-vix": {
       "title": "India VIX",
@@ -66,9 +66,9 @@
     }
   },
   "cnn": {
-    "value": 49.77,
+    "value": 49.17,
     "rating": "neutral",
-    "timestamp": "2026-12-29T18:21:14+00:00",
+    "timestamp": "2026-12-29T23:47:07+00:00",
     "previousClose": 52.29,
     "previous1Week": 48.89,
     "previous1Month": 29.46,
@@ -80,20 +80,20 @@
     "componentDepths": {
       "cnn-momentum-sp500": 1589,
       "cnn-momentum-sp125": 1589,
-      "cnn-price-strength": 1589,
-      "cnn-price-breadth": 1589,
-      "cnn-put-call": 1588,
+      "cnn-price-strength": 1590,
+      "cnn-price-breadth": 1590,
+      "cnn-put-call": 1589,
       "cnn-vix": 1589,
       "cnn-vix50": 1589,
-      "cnn-junk-bond": 1589,
-      "cnn-safe-haven": 1588
+      "cnn-junk-bond": 1590,
+      "cnn-safe-haven": 1589
     }
   },
   "crypto": {
-    "value": 12,
+    "value": 10,
     "classification": "Extreme Fear",
-    "timestamp": "2026-12-29",
-    "historyDays": 3250
+    "timestamp": "2026-12-30",
+    "historyDays": 3251
   },
   "nse": {
     "indices": {
@@ -304,23 +304,23 @@
   "sources": {
     "yahoo": {
       "ok": true,
-      "ms": 276
+      "ms": 211
     },
     "tickertape": {
       "ok": true,
-      "ms": 130
+      "ms": 113
     },
     "nse": {
       "ok": true,
-      "ms": 236
+      "ms": 291
     },
     "cnn": {
       "ok": true,
-      "ms": 204
+      "ms": 198
     },
     "crypto": {
       "ok": true,
-      "ms": 243
+      "ms": 508
     }
   },
   "unavailable": [],
