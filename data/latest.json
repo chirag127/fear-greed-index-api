@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-31T10:10:48.646Z",
-  "asOf": "2026-12-30",
+  "updated": "2026-12-31T18:23:34.152Z",
+  "asOf": "2026-12-31",
   "headline": {
     "mmi": {
       "title": "Tickertape Market Mood Index",
       "short": "MMI",
-      "value": 43.1015,
+      "value": 43.5465,
       "date": "2026-12-31",
       "zone": {
         "label": "Fear",
@@ -16,13 +16,13 @@
     "cnn-fng": {
       "title": "CNN Fear & Greed Index",
       "short": "CNN F&G",
-      "value": 44.4286,
+      "value": 39.2571,
       "date": "2026-12-31",
       "zone": {
         "label": "Fear",
         "color": "#e67e22"
       },
-      "previous": 44.4286
+      "previous": 47.2286
     },
     "crypto-fng": {
       "title": "Crypto Fear & Greed Index",
@@ -38,17 +38,17 @@
     "india-vix": {
       "title": "India VIX",
       "short": "VIX",
-      "value": 13.3875,
+      "value": 13.37,
       "date": "2026-12-31",
       "zone": null,
-      "previous": 13.34
+      "previous": 13.39
     }
   },
   "tickertape": {
-    "value": 43.1,
+    "value": 43.55,
     "date": "2026-12-31",
-    "indicator": 43.1,
-    "nifty": 25260.4,
+    "indicator": 43.55,
+    "nifty": 25309.9,
     "lastDay": {
       "value": 41.79,
       "date": "2026-12-30",
@@ -66,9 +66,9 @@
     }
   },
   "cnn": {
-    "value": 44.43,
+    "value": 39.26,
     "rating": "fear",
-    "timestamp": "2026-12-31T09:54:01+00:00",
+    "timestamp": "2026-12-31T18:21:15+00:00",
     "previousClose": 44.43,
     "previous1Week": 52.4,
     "previous1Month": 30.03,
@@ -78,8 +78,8 @@
     "historyFrom": "2020-09-01",
     "historyTo": "2026-12-31",
     "componentDepths": {
-      "cnn-momentum-sp500": 1590,
-      "cnn-momentum-sp125": 1590,
+      "cnn-momentum-sp500": 1591,
+      "cnn-momentum-sp125": 1591,
       "cnn-price-strength": 1591,
       "cnn-price-breadth": 1591,
       "cnn-put-call": 1590,
@@ -99,162 +99,162 @@
     "indices": {
       "nifty50": {
         "name": "NIFTY 50",
-        "level": 25260.4,
-        "changePct": 0.72,
-        "pe": 20.43,
-        "pb": 3.08,
-        "dy": 1.36,
-        "advances": 34,
-        "declines": 16,
+        "level": 25309.9,
+        "changePct": 0.92,
+        "pe": 20.65,
+        "pb": 3.11,
+        "dy": 1.35,
+        "advances": 36,
+        "declines": 14,
         "yearHigh": 26373.2,
         "yearLow": 22179.9,
-        "pctFromYearHigh": -4.22
+        "pctFromYearHigh": -4.03
       },
       "nifty100": {
         "name": "NIFTY 100",
-        "level": 26094.1,
-        "changePct": 0.75,
-        "pe": 19.77,
-        "pb": 3.13,
-        "dy": 1.37,
-        "advances": 67,
-        "declines": 33,
+        "level": 26141,
+        "changePct": 0.93,
+        "pe": 19.98,
+        "pb": 3.16,
+        "dy": 1.36,
+        "advances": 69,
+        "declines": 31,
         "yearHigh": 27014.25,
         "yearLow": 22720.45,
-        "pctFromYearHigh": -3.41
+        "pctFromYearHigh": -3.23
       },
       "nifty500": {
         "name": "NIFTY 500",
-        "level": 23606.4,
-        "changePct": 0.7,
-        "pe": 21.9,
-        "pb": 3.28,
-        "dy": 1.22,
-        "advances": 353,
-        "declines": 144,
+        "level": 23642.85,
+        "changePct": 0.85,
+        "pe": 22.17,
+        "pb": 3.33,
+        "dy": 1.2,
+        "advances": 359,
+        "declines": 138,
         "yearHigh": 24420.9,
         "yearLow": 20385.65,
-        "pctFromYearHigh": -3.34
+        "pctFromYearHigh": -3.19
       },
       "nifty-next50": {
         "name": "NIFTY NEXT 50",
-        "level": 71511.4,
-        "changePct": 0.86,
-        "pe": 17.17,
-        "pb": 3.4,
-        "dy": 1.41,
+        "level": 71586.4,
+        "changePct": 0.96,
+        "pe": 17.34,
+        "pb": 3.44,
+        "dy": 1.4,
         "advances": 33,
         "declines": 17,
         "yearHigh": 75000.4,
         "yearLow": 59896.1,
-        "pctFromYearHigh": -4.65
+        "pctFromYearHigh": -4.55
       },
       "nifty-bank": {
         "name": "NIFTY BANK",
-        "level": 62834.65,
-        "changePct": 0.29,
-        "pe": 13.85,
-        "pb": 1.89,
+        "level": 62959.55,
+        "changePct": 0.49,
+        "pe": 13.84,
+        "pb": 1.88,
         "dy": 1,
-        "advances": 4,
-        "declines": 10,
+        "advances": 6,
+        "declines": 8,
         "yearHigh": 65193.4,
         "yearLow": 49954.85,
-        "pctFromYearHigh": -3.62
+        "pctFromYearHigh": -3.43
       },
       "nifty-midcap100": {
         "name": "NIFTY MIDCAP 100",
-        "level": 60787.4,
-        "changePct": 0.61,
-        "pe": 27.13,
-        "pb": 3.85,
-        "dy": 0.9,
-        "advances": 67,
-        "declines": 33,
+        "level": 60870.75,
+        "changePct": 0.75,
+        "pe": 27.52,
+        "pb": 3.91,
+        "dy": 0.88,
+        "advances": 69,
+        "declines": 30,
         "yearHigh": 64450.9,
         "yearLow": 52032.85,
-        "pctFromYearHigh": -5.68
+        "pctFromYearHigh": -5.55
       },
       "nifty-midcap150": {
         "name": "NIFTY MIDCAP 150",
-        "level": 22268.6,
-        "changePct": 0.6,
-        "pe": 27.48,
-        "pb": 3.88,
-        "dy": 0.94,
-        "advances": 100,
-        "declines": 48,
+        "level": 22297.65,
+        "changePct": 0.73,
+        "pe": 27.85,
+        "pb": 3.94,
+        "dy": 0.93,
+        "advances": 102,
+        "declines": 46,
         "yearHigh": 23647.5,
         "yearLow": 19218,
-        "pctFromYearHigh": -5.83
+        "pctFromYearHigh": -5.71
       },
       "nifty-smallcap100": {
         "name": "NIFTY SMALLCAP 100",
-        "level": 19307.45,
-        "changePct": 0.25,
-        "pe": 34.33,
-        "pb": 3.75,
-        "dy": 0.63,
-        "advances": 69,
-        "declines": 30,
+        "level": 19322.55,
+        "changePct": 0.33,
+        "pe": 34.19,
+        "pb": 3.79,
+        "dy": 0.62,
+        "advances": 71,
+        "declines": 28,
         "yearHigh": 20187.8,
         "yearLow": 14986,
-        "pctFromYearHigh": -4.36
+        "pctFromYearHigh": -4.29
       },
       "nifty-smallcap250": {
         "name": "NIFTY SMALLCAP 250",
-        "level": 17619.7,
-        "changePct": 0.56,
-        "pe": 31.63,
-        "pb": 3.38,
-        "dy": 0.76,
-        "advances": 186,
-        "declines": 63,
+        "level": 17626.7,
+        "changePct": 0.6,
+        "pe": 31.99,
+        "pb": 3.44,
+        "dy": 0.75,
+        "advances": 188,
+        "declines": 61,
         "yearHigh": 18551,
         "yearLow": 14143.45,
-        "pctFromYearHigh": -5.02
+        "pctFromYearHigh": -4.98
       }
     },
     "flows": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "rows": [
         {
           "category": "DII",
-          "date": "2026-12-30",
-          "buy": 43576.54,
-          "sell": 41097.16,
-          "net": 2479.38
+          "date": "2026-12-31",
+          "buy": 14878.33,
+          "sell": 13595.83,
+          "net": 1282.5
         },
         {
           "category": "FII/FPI",
-          "date": "2026-12-30",
-          "buy": 13379.39,
-          "sell": 13748.47,
-          "net": -369.08
+          "date": "2026-12-31",
+          "buy": 8812.41,
+          "sell": 7319.79,
+          "net": 1492.62
         }
       ]
     },
     "breadth": {
       "nifty50": {
-        "advances": 34,
-        "declines": 16,
+        "advances": 36,
+        "declines": 14,
         "unchanged": 0,
-        "net": 18,
-        "ratio": 0.68
+        "net": 22,
+        "ratio": 0.72
       },
       "nifty100": {
-        "advances": 67,
-        "declines": 33,
+        "advances": 69,
+        "declines": 31,
         "unchanged": 0,
-        "net": 34,
-        "ratio": 0.67
+        "net": 38,
+        "ratio": 0.69
       },
       "nifty500": {
-        "advances": 353,
-        "declines": 144,
+        "advances": 359,
+        "declines": 138,
         "unchanged": 3,
-        "net": 209,
-        "ratio": 0.71
+        "net": 221,
+        "ratio": 0.722
       },
       "nifty-next50": {
         "advances": 33,
@@ -264,63 +264,63 @@
         "ratio": 0.66
       },
       "nifty-bank": {
-        "advances": 4,
-        "declines": 10,
+        "advances": 6,
+        "declines": 8,
         "unchanged": 0,
-        "net": -6,
-        "ratio": 0.286
+        "net": -2,
+        "ratio": 0.429
       },
       "nifty-midcap100": {
-        "advances": 67,
-        "declines": 33,
-        "unchanged": 0,
-        "net": 34,
-        "ratio": 0.67
-      },
-      "nifty-midcap150": {
-        "advances": 100,
-        "declines": 48,
-        "unchanged": 2,
-        "net": 52,
-        "ratio": 0.676
-      },
-      "nifty-smallcap100": {
         "advances": 69,
         "declines": 30,
         "unchanged": 1,
         "net": 39,
         "ratio": 0.697
       },
-      "nifty-smallcap250": {
-        "advances": 186,
-        "declines": 63,
+      "nifty-midcap150": {
+        "advances": 102,
+        "declines": 46,
+        "unchanged": 2,
+        "net": 56,
+        "ratio": 0.689
+      },
+      "nifty-smallcap100": {
+        "advances": 71,
+        "declines": 28,
         "unchanged": 1,
-        "net": 123,
-        "ratio": 0.747
+        "net": 43,
+        "ratio": 0.717
+      },
+      "nifty-smallcap250": {
+        "advances": 188,
+        "declines": 61,
+        "unchanged": 1,
+        "net": 127,
+        "ratio": 0.755
       }
     },
-    "vix": 13.34
+    "vix": 13.37
   },
   "sources": {
     "yahoo": {
       "ok": true,
-      "ms": 251
+      "ms": 233
     },
     "tickertape": {
       "ok": true,
-      "ms": 154
+      "ms": 146
     },
     "nse": {
       "ok": true,
-      "ms": 265
+      "ms": 463
     },
     "cnn": {
       "ok": true,
-      "ms": 240
+      "ms": 241
     },
     "crypto": {
       "ok": true,
-      "ms": 255
+      "ms": 289
     }
   },
   "unavailable": [],
