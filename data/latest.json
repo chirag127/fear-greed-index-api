@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T18:23:34.152Z",
+  "updated": "2026-12-31T23:58:35.355Z",
   "asOf": "2026-12-31",
   "headline": {
     "mmi": {
@@ -16,7 +16,7 @@
     "cnn-fng": {
       "title": "CNN Fear & Greed Index",
       "short": "CNN F&G",
-      "value": 39.2571,
+      "value": 40.7714,
       "date": "2026-12-31",
       "zone": {
         "label": "Fear",
@@ -66,9 +66,9 @@
     }
   },
   "cnn": {
-    "value": 39.26,
+    "value": 40.77,
     "rating": "fear",
-    "timestamp": "2026-12-31T18:21:15+00:00",
+    "timestamp": "2026-12-31T23:39:39+00:00",
     "previousClose": 44.43,
     "previous1Week": 52.4,
     "previous1Month": 30.03,
@@ -304,23 +304,23 @@
   "sources": {
     "yahoo": {
       "ok": true,
-      "ms": 233
+      "ms": 224
     },
     "tickertape": {
       "ok": true,
-      "ms": 146
+      "ms": 99
     },
     "nse": {
       "ok": true,
-      "ms": 463
+      "ms": 303
     },
     "cnn": {
       "ok": true,
-      "ms": 241
+      "ms": 221
     },
     "crypto": {
       "ok": true,
-      "ms": 289
+      "ms": 248
     }
   },
   "unavailable": [],

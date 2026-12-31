@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T18:23:34.151Z",
+  "generated": "2026-12-31T23:58:35.354Z",
   "count": 82,
   "declared": 82,
   "groups": {
@@ -257,7 +257,7 @@
       "points": 1591,
       "first": "2020-09-01",
       "last": "2026-12-31",
-      "lastValue": 39.2571,
+      "lastValue": 40.7714,
       "zone": {
         "label": "Fear",
         "color": "#e67e22"
@@ -280,7 +280,7 @@
       "points": 1590,
       "first": "2020-09-01",
       "last": "2026-12-31",
-      "lastValue": 7228.26,
+      "lastValue": 7265.61,
       "zone": null
     },
     {
@@ -300,7 +300,7 @@
       "points": 1590,
       "first": "2020-09-01",
       "last": "2026-12-31",
-      "lastValue": 7539.4402,
+      "lastValue": 7539.739,
       "zone": null
     },
     {
@@ -320,7 +320,7 @@
       "points": 1591,
       "first": "2020-09-01",
       "last": "2026-12-31",
-      "lastValue": -5.5639,
+      "lastValue": -5.5934,
       "zone": null
     },
     {
@@ -340,7 +340,7 @@
       "points": 1591,
       "first": "2020-09-01",
       "last": "2026-12-31",
-      "lastValue": 712.7362,
+      "lastValue": 721.2658,
       "zone": null
     },
     {
@@ -360,7 +360,7 @@
       "points": 1590,
       "first": "2020-09-01",
       "last": "2026-12-31",
-      "lastValue": 0.8077,
+      "lastValue": 0.7856,
       "zone": null
     },
     {
@@ -380,7 +380,7 @@
       "points": 1590,
       "first": "2020-09-01",
       "last": "2026-12-31",
-      "lastValue": 19.08,
+      "lastValue": 17.69,
       "zone": null
     },
     {
@@ -400,7 +400,7 @@
       "points": 1590,
       "first": "2020-09-01",
       "last": "2026-12-31",
-      "lastValue": 21.0506,
+      "lastValue": 21.0228,
       "zone": null
     },
     {
@@ -420,7 +420,7 @@
       "points": 1591,
       "first": "2020-09-01",
       "last": "2026-12-31",
-      "lastValue": 1.2619,
+      "lastValue": 1.2684,
       "zone": null
     },
     {
@@ -440,7 +440,7 @@
       "points": 1590,
       "first": "2020-09-01",
       "last": "2026-12-31",
-      "lastValue": -1.9212,
+      "lastValue": -1.3888,
       "zone": null
     },
     {
