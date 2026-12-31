@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T21:47:27.333Z",
+  "generated": "2026-12-31T02:08:44.347Z",
   "count": 82,
   "declared": 82,
   "groups": {
@@ -171,10 +171,10 @@
       "source": "alternative.me",
       "sourceUrl": "https://alternative.me/crypto/fear-and-greed-index/",
       "description": "alternative.me crypto sentiment composite. A fast, 24/7 risk-appetite proxy.",
-      "points": 3251,
+      "points": 3252,
       "first": "2018-02-01",
-      "last": "2026-12-30",
-      "lastValue": 10,
+      "last": "2026-12-31",
+      "lastValue": 19,
       "zone": {
         "label": "Extreme Fear",
         "color": "#c0392b"
@@ -257,7 +257,7 @@
       "points": 1590,
       "first": "2020-09-01",
       "last": "2026-12-30",
-      "lastValue": 44.4,
+      "lastValue": 44.4286,
       "zone": {
         "label": "Fear",
         "color": "#e67e22"
@@ -360,7 +360,7 @@
       "points": 1589,
       "first": "2020-09-01",
       "last": "2026-12-30",
-      "lastValue": 0.7509,
+      "lastValue": 0.7506,
       "zone": null
     },
     {
@@ -1407,7 +1407,7 @@
       "points": 67,
       "first": "2026-09-16",
       "last": "2026-12-30",
-      "lastValue": -216,
+      "lastValue": -214,
       "zone": null
     },
     {
@@ -1427,7 +1427,7 @@
       "points": 67,
       "first": "2026-09-16",
       "last": "2026-12-30",
-      "lastValue": 0.282,
+      "lastValue": 0.284,
       "zone": null
     },
     {
@@ -1641,7 +1641,7 @@
       "points": 67,
       "first": "2026-09-16",
       "last": "2026-12-30",
-      "lastValue": -142,
+      "lastValue": -140,
       "zone": null
     },
     {
@@ -1661,7 +1661,7 @@
       "points": 67,
       "first": "2026-09-16",
       "last": "2026-12-30",
-      "lastValue": 0.216,
+      "lastValue": 0.22,
       "zone": null
     },
     {

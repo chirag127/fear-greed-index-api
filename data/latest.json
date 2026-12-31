@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:47:27.335Z",
+  "updated": "2026-12-31T02:08:44.349Z",
   "asOf": "2026-12-30",
   "headline": {
     "mmi": {
@@ -16,7 +16,7 @@
     "cnn-fng": {
       "title": "CNN Fear & Greed Index",
       "short": "CNN F&G",
-      "value": 44.4,
+      "value": 44.4286,
       "date": "2026-12-30",
       "zone": {
         "label": "Fear",
@@ -27,13 +27,13 @@
     "crypto-fng": {
       "title": "Crypto Fear & Greed Index",
       "short": "Crypto F&G",
-      "value": 10,
-      "date": "2026-12-30",
+      "value": 19,
+      "date": "2026-12-31",
       "zone": {
         "label": "Extreme Fear",
         "color": "#c0392b"
       },
-      "previous": 12
+      "previous": 10
     },
     "india-vix": {
       "title": "India VIX",
@@ -66,9 +66,9 @@
     }
   },
   "cnn": {
-    "value": 44.4,
+    "value": 44.43,
     "rating": "fear",
-    "timestamp": "2026-12-30T21:31:57+00:00",
+    "timestamp": "2026-12-30T23:59:53+00:00",
     "previousClose": 49.17,
     "previous1Week": 51.74,
     "previous1Month": 30.03,
@@ -80,20 +80,20 @@
     "componentDepths": {
       "cnn-momentum-sp500": 1590,
       "cnn-momentum-sp125": 1590,
-      "cnn-price-strength": 1590,
-      "cnn-price-breadth": 1590,
-      "cnn-put-call": 1589,
+      "cnn-price-strength": 1591,
+      "cnn-price-breadth": 1591,
+      "cnn-put-call": 1590,
       "cnn-vix": 1590,
       "cnn-vix50": 1590,
-      "cnn-junk-bond": 1590,
-      "cnn-safe-haven": 1589
+      "cnn-junk-bond": 1591,
+      "cnn-safe-haven": 1590
     }
   },
   "crypto": {
-    "value": 10,
+    "value": 19,
     "classification": "Extreme Fear",
-    "timestamp": "2026-12-30",
-    "historyDays": 3251
+    "timestamp": "2026-12-31",
+    "historyDays": 3252
   },
   "nse": {
     "indices": {
@@ -130,8 +130,8 @@
         "pe": 21.9,
         "pb": 3.28,
         "dy": 1.22,
-        "advances": 141,
-        "declines": 357,
+        "advances": 142,
+        "declines": 356,
         "yearHigh": 24420.9,
         "yearLow": 20385.65,
         "pctFromYearHigh": -4
@@ -208,8 +208,8 @@
         "pe": 31.63,
         "pb": 3.38,
         "dy": 0.76,
-        "advances": 54,
-        "declines": 196,
+        "advances": 55,
+        "declines": 195,
         "yearHigh": 18551,
         "yearLow": 14143.45,
         "pctFromYearHigh": -5.55
@@ -250,11 +250,11 @@
         "ratio": 0.404
       },
       "nifty500": {
-        "advances": 141,
-        "declines": 357,
+        "advances": 142,
+        "declines": 356,
         "unchanged": 2,
-        "net": -216,
-        "ratio": 0.283
+        "net": -214,
+        "ratio": 0.285
       },
       "nifty-next50": {
         "advances": 17,
@@ -292,11 +292,11 @@
         "ratio": 0.18
       },
       "nifty-smallcap250": {
-        "advances": 54,
-        "declines": 196,
+        "advances": 55,
+        "declines": 195,
         "unchanged": 0,
-        "net": -142,
-        "ratio": 0.216
+        "net": -140,
+        "ratio": 0.22
       }
     },
     "vix": 13.39
@@ -304,23 +304,23 @@
   "sources": {
     "yahoo": {
       "ok": true,
-      "ms": 190
+      "ms": 192
     },
     "tickertape": {
       "ok": true,
-      "ms": 113
+      "ms": 69
     },
     "nse": {
       "ok": true,
-      "ms": 497
+      "ms": 181
     },
     "cnn": {
       "ok": true,
-      "ms": 180
+      "ms": 142
     },
     "crypto": {
       "ok": true,
-      "ms": 410
+      "ms": 332
     }
   },
   "unavailable": [],
