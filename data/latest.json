@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T15:34:42.873Z",
+  "updated": "2027-01-01T21:57:03.236Z",
   "asOf": "2027-01-01",
   "headline": {
     "mmi": {
@@ -38,10 +38,10 @@
     "india-vix": {
       "title": "India VIX",
       "short": "VIX",
-      "value": 13.365,
+      "value": 13.28,
       "date": "2027-01-01",
       "zone": null,
-      "previous": 13.28
+      "previous": 13.37
     }
   },
   "tickertape": {
@@ -304,23 +304,23 @@
   "sources": {
     "yahoo": {
       "ok": true,
-      "ms": 310
+      "ms": 232
     },
     "tickertape": {
       "ok": true,
-      "ms": 98
+      "ms": 144
     },
     "nse": {
       "ok": true,
-      "ms": 660
+      "ms": 1473
     },
     "cnn": {
       "ok": true,
-      "ms": 133
+      "ms": 102
     },
     "crypto": {
       "ok": true,
-      "ms": 391
+      "ms": 361
     }
   },
   "unavailable": [],
