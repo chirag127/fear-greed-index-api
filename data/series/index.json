@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T06:18:47.328Z",
+  "generated": "2027-01-01T15:34:42.871Z",
   "count": 82,
   "declared": 82,
   "groups": {
@@ -130,7 +130,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2027-01-01",
-      "lastValue": 42.5111,
+      "lastValue": 42.1274,
       "zone": {
         "label": "Fear",
         "color": "#e67e22"
@@ -153,7 +153,7 @@
       "points": 2524,
       "first": "2016-09-16",
       "last": "2027-01-01",
-      "lastValue": 13.3475,
+      "lastValue": 13.365,
       "zone": null
     },
     {
@@ -196,7 +196,7 @@
       "points": 2536,
       "first": "2016-09-16",
       "last": "2027-01-01",
-      "lastValue": 82222.1484,
+      "lastValue": 82228.8281,
       "zone": null
     },
     {
@@ -216,7 +216,7 @@
       "points": 2540,
       "first": "2016-09-16",
       "last": "2027-01-01",
-      "lastValue": 31980.4004,
+      "lastValue": 31888.0508,
       "zone": null
     },
     {
@@ -236,7 +236,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2027-01-01",
-      "lastValue": 25274.7,
+      "lastValue": 25275.5,
       "zone": null
     },
     {
@@ -460,7 +460,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 20.65,
+      "lastValue": 20.63,
       "zone": null
     },
     {
@@ -518,7 +518,7 @@
       "points": 2552,
       "first": "2016-09-01",
       "last": "2027-01-01",
-      "lastValue": 25289.25,
+      "lastValue": 25275.5,
       "zone": null
     },
     {
@@ -538,7 +538,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 19.98,
+      "lastValue": 19.95,
       "zone": null
     },
     {
@@ -596,7 +596,7 @@
       "points": 2551,
       "first": "2016-09-01",
       "last": "2027-01-01",
-      "lastValue": 26107.3496,
+      "lastValue": 26099.9004,
       "zone": null
     },
     {
@@ -616,7 +616,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 22.17,
+      "lastValue": 22.14,
       "zone": null
     },
     {
@@ -636,7 +636,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 3.33,
+      "lastValue": 3.32,
       "zone": null
     },
     {
@@ -674,7 +674,7 @@
       "points": 2551,
       "first": "2016-09-01",
       "last": "2027-01-01",
-      "lastValue": 23614.1504,
+      "lastValue": 23613.0996,
       "zone": null
     },
     {
@@ -694,7 +694,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 17.34,
+      "lastValue": 17.29,
       "zone": null
     },
     {
@@ -714,7 +714,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 3.44,
+      "lastValue": 3.43,
       "zone": null
     },
     {
@@ -752,7 +752,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 71296.65,
+      "lastValue": 71401.9,
       "zone": null
     },
     {
@@ -772,7 +772,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 13.84,
+      "lastValue": 13.81,
       "zone": null
     },
     {
@@ -830,7 +830,7 @@
       "points": 2551,
       "first": "2016-09-01",
       "last": "2027-01-01",
-      "lastValue": 62878.1484,
+      "lastValue": 62838,
       "zone": null
     },
     {
@@ -850,7 +850,7 @@
       "points": 2156,
       "first": "2018-04-02",
       "last": "2026-12-31",
-      "lastValue": 27.52,
+      "lastValue": 27.48,
       "zone": null
     },
     {
@@ -870,7 +870,7 @@
       "points": 2156,
       "first": "2018-04-02",
       "last": "2026-12-31",
-      "lastValue": 3.91,
+      "lastValue": 3.9,
       "zone": null
     },
     {
@@ -889,7 +889,7 @@
       "points": 2156,
       "first": "2018-04-02",
       "last": "2026-12-31",
-      "lastValue": 0.88,
+      "lastValue": 0.89,
       "zone": null
     },
     {
@@ -908,7 +908,7 @@
       "points": 2156,
       "first": "2018-04-02",
       "last": "2026-12-31",
-      "lastValue": 60785.1,
+      "lastValue": 60795.45,
       "zone": null
     },
     {
@@ -928,7 +928,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 27.85,
+      "lastValue": 27.81,
       "zone": null
     },
     {
@@ -948,7 +948,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 3.94,
+      "lastValue": 3.93,
       "zone": null
     },
     {
@@ -986,7 +986,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 22267.8,
+      "lastValue": 22262.35,
       "zone": null
     },
     {
@@ -1006,7 +1006,7 @@
       "points": 2156,
       "first": "2018-04-02",
       "last": "2026-12-31",
-      "lastValue": 34.19,
+      "lastValue": 34.21,
       "zone": null
     },
     {
@@ -1064,7 +1064,7 @@
       "points": 2156,
       "first": "2018-04-02",
       "last": "2026-12-31",
-      "lastValue": 19310.95,
+      "lastValue": 19336.9,
       "zone": null
     },
     {
@@ -1084,7 +1084,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 31.99,
+      "lastValue": 32.03,
       "zone": null
     },
     {
@@ -1142,7 +1142,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 17611.85,
+      "lastValue": 17650,
       "zone": null
     },
     {
@@ -1163,7 +1163,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 19.57,
+      "lastValue": 19.45,
       "zone": null
     },
     {
@@ -1184,7 +1184,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 30.78,
+      "lastValue": 30.94,
       "zone": null
     },
     {
@@ -1205,7 +1205,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 33.16,
+      "lastValue": 33.29,
       "zone": null
     },
     {
@@ -1226,7 +1226,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 13.35,
+      "lastValue": 13.24,
       "zone": null
     },
     {
@@ -1247,7 +1247,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 50.4,
+      "lastValue": 50.27,
       "zone": null
     },
     {
@@ -1268,7 +1268,7 @@
       "points": 2511,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 39.26,
+      "lastValue": 38.88,
       "zone": null
     },
     {
@@ -1289,7 +1289,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 13,
+      "lastValue": 12.94,
       "zone": null
     },
     {
@@ -1310,7 +1310,7 @@
       "points": 2545,
       "first": "2016-09-01",
       "last": "2026-12-31",
-      "lastValue": 16.65,
+      "lastValue": 16.62,
       "zone": null
     },
     {
@@ -1329,7 +1329,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2026-12-31",
-      "lastValue": -12,
+      "lastValue": -7,
       "zone": null
     },
     {
@@ -1349,7 +1349,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2026-12-31",
-      "lastValue": 0.38,
+      "lastValue": 0.42,
       "zone": null
     },
     {
@@ -1368,7 +1368,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2026-12-31",
-      "lastValue": -42,
+      "lastValue": -15,
       "zone": null
     },
     {
@@ -1388,7 +1388,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2026-12-31",
-      "lastValue": 0.29,
+      "lastValue": 0.42,
       "zone": null
     },
     {
@@ -1407,7 +1407,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2026-12-31",
-      "lastValue": -83,
+      "lastValue": -4,
       "zone": null
     },
     {
@@ -1427,7 +1427,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2026-12-31",
-      "lastValue": 0.416,
+      "lastValue": 0.492,
       "zone": null
     },
     {
@@ -1446,7 +1446,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2026-12-31",
-      "lastValue": -30,
+      "lastValue": -8,
       "zone": null
     },
     {
@@ -1466,7 +1466,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2026-12-31",
-      "lastValue": 0.2,
+      "lastValue": 0.42,
       "zone": null
     },
     {
@@ -1485,7 +1485,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2026-12-31",
-      "lastValue": -6,
+      "lastValue": -2,
       "zone": null
     },
     {
@@ -1505,7 +1505,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2026-12-31",
-      "lastValue": 0.2857,
+      "lastValue": 0.4286,
       "zone": null
     },
     {
@@ -1524,7 +1524,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2026-12-31",
-      "lastValue": -25,
+      "lastValue": -16,
       "zone": null
     },
     {
@@ -1544,7 +1544,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2026-12-31",
-      "lastValue": 0.37,
+      "lastValue": 0.41,
       "zone": null
     },
     {
@@ -1563,7 +1563,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2026-12-31",
-      "lastValue": -27,
+      "lastValue": -24,
       "zone": null
     },
     {
@@ -1583,7 +1583,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2026-12-31",
-      "lastValue": 0.4067,
+      "lastValue": 0.4133,
       "zone": null
     },
     {
@@ -1602,7 +1602,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2026-12-31",
-      "lastValue": -6,
+      "lastValue": 9,
       "zone": null
     },
     {
@@ -1622,7 +1622,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2026-12-31",
-      "lastValue": 0.47,
+      "lastValue": 0.54,
       "zone": null
     },
     {
@@ -1641,7 +1641,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2026-12-31",
-      "lastValue": -14,
+      "lastValue": 35,
       "zone": null
     },
     {
@@ -1661,7 +1661,7 @@
       "points": 68,
       "first": "2026-09-16",
       "last": "2026-12-31",
-      "lastValue": 0.472,
+      "lastValue": 0.568,
       "zone": null
     },
     {
@@ -1677,10 +1677,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/fiidiiTradeReact",
       "description": "Foreign institutional net buy/sell in the cash market, in INR crore.",
-      "points": 67,
+      "points": 68,
       "first": "2026-09-16",
-      "last": "2026-12-31",
-      "lastValue": 1492.62,
+      "last": "2027-01-01",
+      "lastValue": -683.65,
       "zone": null
     },
     {
@@ -1696,10 +1696,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/fiidiiTradeReact",
       "description": "Domestic institutional net buy/sell in the cash market, in INR crore.",
-      "points": 67,
+      "points": 68,
       "first": "2026-09-16",
-      "last": "2026-12-31",
-      "lastValue": 1282.5,
+      "last": "2027-01-01",
+      "lastValue": -1215.61,
       "zone": null
     },
     {
@@ -1716,10 +1716,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/fiidiiTradeReact",
       "description": "Running sum of FII net flows — the persistent-foreign-selling signal.",
-      "points": 67,
+      "points": 68,
       "first": "2026-09-16",
-      "last": "2026-12-31",
-      "lastValue": 60803.29,
+      "last": "2027-01-01",
+      "lastValue": 60119.64,
       "zone": null
     },
     {
@@ -1736,10 +1736,10 @@
       "source": "nseindia.com",
       "sourceUrl": "https://www.nseindia.com/api/fiidiiTradeReact",
       "description": "Running sum of DII net flows. DIIs often absorb FII selling.",
-      "points": 67,
+      "points": 68,
       "first": "2026-09-16",
-      "last": "2026-12-31",
-      "lastValue": 71073.42,
+      "last": "2027-01-01",
+      "lastValue": 69857.81,
       "zone": null
     }
   ]
