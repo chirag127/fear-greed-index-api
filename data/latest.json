@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T21:57:03.236Z",
+  "updated": "2027-01-02T02:28:57.809Z",
   "asOf": "2027-01-01",
   "headline": {
     "mmi": {
@@ -27,8 +27,8 @@
     "crypto-fng": {
       "title": "Crypto Fear & Greed Index",
       "short": "Crypto F&G",
-      "value": 19,
-      "date": "2027-01-01",
+      "value": 12,
+      "date": "2027-01-02",
       "zone": {
         "label": "Extreme Fear",
         "color": "#c0392b"
@@ -85,15 +85,15 @@
       "cnn-put-call": 1591,
       "cnn-vix": 1591,
       "cnn-vix50": 1591,
-      "cnn-junk-bond": 1592,
+      "cnn-junk-bond": 1593,
       "cnn-safe-haven": 1591
     }
   },
   "crypto": {
-    "value": 19,
+    "value": 12,
     "classification": "Extreme Fear",
-    "timestamp": "2027-01-01",
-    "historyDays": 3253
+    "timestamp": "2027-01-02",
+    "historyDays": 3254
   },
   "nse": {
     "indices": {
@@ -304,23 +304,23 @@
   "sources": {
     "yahoo": {
       "ok": true,
-      "ms": 232
+      "ms": 278
     },
     "tickertape": {
       "ok": true,
-      "ms": 144
+      "ms": 161
     },
     "nse": {
       "ok": true,
-      "ms": 1473
+      "ms": 186
     },
     "cnn": {
       "ok": true,
-      "ms": 102
+      "ms": 229
     },
     "crypto": {
       "ok": true,
-      "ms": 361
+      "ms": 289
     }
   },
   "unavailable": [],
