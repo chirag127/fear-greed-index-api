@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T02:28:57.809Z",
+  "updated": "2027-01-02T09:53:02.365Z",
   "asOf": "2027-01-01",
   "headline": {
     "mmi": {
@@ -304,23 +304,23 @@
   "sources": {
     "yahoo": {
       "ok": true,
-      "ms": 278
+      "ms": 221
     },
     "tickertape": {
       "ok": true,
-      "ms": 161
+      "ms": 84
     },
     "nse": {
       "ok": true,
-      "ms": 186
+      "ms": 264
     },
     "cnn": {
       "ok": true,
-      "ms": 229
+      "ms": 212
     },
     "crypto": {
       "ok": true,
-      "ms": 289
+      "ms": 171
     }
   },
   "unavailable": [],
